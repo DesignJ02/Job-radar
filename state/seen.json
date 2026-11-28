@@ -309,9 +309,21 @@
   "li:4493896432": "2026-11-28T01:56:41.790037+00:00",
   "li:4495098670": "2026-11-28T01:56:41.790037+00:00",
   "li:4495088299": "2026-11-28T01:56:41.790037+00:00",
-  "li:4495801547": "2026-11-28T01:56:41.790037+00:00"
+  "li:4495801547": "2026-11-28T01:56:41.790037+00:00",
+  "li:4496020425": "2026-11-28T17:49:16.416616+00:00"
  },
  "recent": [
+  {
+   "id": "li:4496020425",
+   "title": "UI/UX Designer",
+   "company": "ABP Network",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-abp-network-4496020425",
+   "source": "LinkedIn",
+   "posted": "2026-11-28T00:00:00",
+   "salary": "",
+   "first_seen": "2026-11-28T17:49:16.416616+00:00"
+  },
   {
    "id": "li:4495801547",
    "title": "Senior Product Designer",
@@ -3600,17 +3612,6 @@
    "posted": "2026-05-19T03:45:42.145000+00:00",
    "salary": "",
    "first_seen": "2026-11-05T00:58:11.675370+00:00"
-  },
-  {
-   "id": "li:4485092894",
-   "title": "Product Designer",
-   "company": "HowNow",
-   "location": "Mumbai Metropolitan Region",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-hownow-4485092894",
-   "source": "LinkedIn",
-   "posted": "2026-11-04T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-05T00:58:11.675370+00:00"
   }
  ],
  "email_pending": [
@@ -6891,6 +6892,17 @@
    "posted": "2026-11-27T00:00:00",
    "salary": "",
    "first_seen": "2026-11-28T01:56:41.790037+00:00"
+  },
+  {
+   "id": "li:4496020425",
+   "title": "UI/UX Designer",
+   "company": "ABP Network",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-abp-network-4496020425",
+   "source": "LinkedIn",
+   "posted": "2026-11-28T00:00:00",
+   "salary": "",
+   "first_seen": "2026-11-28T17:49:16.416616+00:00"
   }
  ],
  "last_email_date": ""
