@@ -315,9 +315,21 @@
   "li:4496053248": "2026-11-29T03:44:31.232630+00:00",
   "li:4496004699": "2026-11-29T03:44:31.232630+00:00",
   "li:4485740975": "2026-11-29T03:44:31.232630+00:00",
-  "li:4494243219": "2026-11-29T03:44:31.232630+00:00"
+  "li:4494243219": "2026-11-29T03:44:31.232630+00:00",
+  "li:4495602783": "2026-11-29T20:53:51.950958+00:00"
  },
  "recent": [
+  {
+   "id": "li:4495602783",
+   "title": "UX/UI Designer",
+   "company": "Dibzz",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-at-dibzz-4495602783",
+   "source": "LinkedIn",
+   "posted": "2026-11-29T00:00:00",
+   "salary": "",
+   "first_seen": "2026-11-29T20:53:51.950958+00:00"
+  },
   {
    "id": "li:4494243219",
    "title": "UI/UX",
@@ -3606,17 +3618,6 @@
    "posted": "2026-11-05T00:00:00",
    "salary": "",
    "first_seen": "2026-11-05T15:49:25.997317+00:00"
-  },
-  {
-   "id": "li:4485587636",
-   "title": "Senior Product Designer",
-   "company": "Motive",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-motive-4485587636",
-   "source": "LinkedIn",
-   "posted": "2026-11-05T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-05T07:44:10.628824+00:00"
   }
  ],
  "email_pending": [
@@ -6963,6 +6964,17 @@
    "posted": "2026-11-28T00:00:00",
    "salary": "",
    "first_seen": "2026-11-29T03:44:31.232630+00:00"
+  },
+  {
+   "id": "li:4495602783",
+   "title": "UX/UI Designer",
+   "company": "Dibzz",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-at-dibzz-4495602783",
+   "source": "LinkedIn",
+   "posted": "2026-11-29T00:00:00",
+   "salary": "",
+   "first_seen": "2026-11-29T20:53:51.950958+00:00"
   }
  ],
  "last_email_date": ""
