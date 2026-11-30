@@ -318,9 +318,21 @@
   "li:4494243219": "2026-11-29T03:44:31.232630+00:00",
   "li:4495602783": "2026-11-29T20:53:51.950958+00:00",
   "li:4496304084": "2026-11-30T02:21:42.899001+00:00",
-  "li:4495602605": "2026-11-30T02:21:42.899001+00:00"
+  "li:4495602605": "2026-11-30T02:21:42.899001+00:00",
+  "gh:hackerrank:8392237": "2026-11-30T11:59:05.332435+00:00"
  },
  "recent": [
+  {
+   "id": "gh:hackerrank:8392237",
+   "title": "Senior Product Designer",
+   "company": "HackerRank",
+   "location": "Hybrid in Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8392237",
+   "source": "Greenhouse",
+   "posted": "2026-11-29T23:51:32-05:00",
+   "salary": "",
+   "first_seen": "2026-11-30T11:59:05.332435+00:00"
+  },
   {
    "id": "li:4495602605",
    "title": "UI/UX Designer",
@@ -3605,17 +3617,6 @@
    "company": "Recrew AI",
    "location": "Bangalore Urban, Karnataka, India",
    "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-recrew-ai-4487744970",
-   "source": "LinkedIn",
-   "posted": "2026-11-05T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-05T15:49:25.997317+00:00"
-  },
-  {
-   "id": "li:4479106973",
-   "title": "UI-UX Designer",
-   "company": "WSP in India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-wsp-in-india-4479106973",
    "source": "LinkedIn",
    "posted": "2026-11-05T00:00:00",
    "salary": "",
@@ -6999,6 +7000,17 @@
    "posted": "2026-11-29T00:00:00",
    "salary": "",
    "first_seen": "2026-11-30T02:21:42.899001+00:00"
+  },
+  {
+   "id": "gh:hackerrank:8392237",
+   "title": "Senior Product Designer",
+   "company": "HackerRank",
+   "location": "Hybrid in Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8392237",
+   "source": "Greenhouse",
+   "posted": "2026-11-29T23:51:32-05:00",
+   "salary": "",
+   "first_seen": "2026-11-30T11:59:05.332435+00:00"
   }
  ],
  "last_email_date": ""
