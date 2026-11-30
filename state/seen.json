@@ -316,9 +316,33 @@
   "li:4496004699": "2026-11-29T03:44:31.232630+00:00",
   "li:4485740975": "2026-11-29T03:44:31.232630+00:00",
   "li:4494243219": "2026-11-29T03:44:31.232630+00:00",
-  "li:4495602783": "2026-11-29T20:53:51.950958+00:00"
+  "li:4495602783": "2026-11-29T20:53:51.950958+00:00",
+  "li:4496304084": "2026-11-30T02:21:42.899001+00:00",
+  "li:4495602605": "2026-11-30T02:21:42.899001+00:00"
  },
  "recent": [
+  {
+   "id": "li:4495602605",
+   "title": "UI/UX Designer",
+   "company": "Scoutit",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-scoutit-4495602605",
+   "source": "LinkedIn",
+   "posted": "2026-11-29T00:00:00",
+   "salary": "",
+   "first_seen": "2026-11-30T02:21:42.899001+00:00"
+  },
+  {
+   "id": "li:4496304084",
+   "title": "Senior UI / UX Designer - AI Hub",
+   "company": "Foundrings LLP",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-ai-hub-at-foundrings-llp-4496304084",
+   "source": "LinkedIn",
+   "posted": "2026-11-29T00:00:00",
+   "salary": "",
+   "first_seen": "2026-11-30T02:21:42.899001+00:00"
+  },
   {
    "id": "li:4495602783",
    "title": "UX/UI Designer",
@@ -3592,28 +3616,6 @@
    "company": "WSP in India",
    "location": "Bengaluru, Karnataka, India",
    "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-wsp-in-india-4479106973",
-   "source": "LinkedIn",
-   "posted": "2026-11-05T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-05T15:49:25.997317+00:00"
-  },
-  {
-   "id": "li:4485823172",
-   "title": "UI/UX Designer",
-   "company": "ThoughtSol Infotech Ltd.",
-   "location": "Noida, Uttar Pradesh, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-thoughtsol-infotech-ltd-4485823172",
-   "source": "LinkedIn",
-   "posted": "2026-11-05T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-05T15:49:25.997317+00:00"
-  },
-  {
-   "id": "li:4487750250",
-   "title": "Senior UX Designer",
-   "company": "SiteRecon",
-   "location": "Noida, Uttar Pradesh, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-at-siterecon-4487750250",
    "source": "LinkedIn",
    "posted": "2026-11-05T00:00:00",
    "salary": "",
@@ -6975,6 +6977,28 @@
    "posted": "2026-11-29T00:00:00",
    "salary": "",
    "first_seen": "2026-11-29T20:53:51.950958+00:00"
+  },
+  {
+   "id": "li:4495602605",
+   "title": "UI/UX Designer",
+   "company": "Scoutit",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-scoutit-4495602605",
+   "source": "LinkedIn",
+   "posted": "2026-11-29T00:00:00",
+   "salary": "",
+   "first_seen": "2026-11-30T02:21:42.899001+00:00"
+  },
+  {
+   "id": "li:4496304084",
+   "title": "Senior UI / UX Designer - AI Hub",
+   "company": "Foundrings LLP",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-ai-hub-at-foundrings-llp-4496304084",
+   "source": "LinkedIn",
+   "posted": "2026-11-29T00:00:00",
+   "salary": "",
+   "first_seen": "2026-11-30T02:21:42.899001+00:00"
   }
  ],
  "last_email_date": ""
