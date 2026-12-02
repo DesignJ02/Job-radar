@@ -331,9 +331,45 @@
   "li:4495945526": "2026-12-01T01:25:59.524486+00:00",
   "li:4495915011": "2026-12-01T01:25:59.524486+00:00",
   "li:4494542008": "2026-12-01T01:25:59.524486+00:00",
-  "li:4496332552": "2026-12-01T01:25:59.524486+00:00"
+  "li:4496332552": "2026-12-01T01:25:59.524486+00:00",
+  "li:4497628132": "2026-12-02T14:38:39.719084+00:00",
+  "li:4495172149": "2026-12-02T14:38:39.719084+00:00",
+  "li:4494885819": "2026-12-02T14:38:39.719084+00:00"
  },
  "recent": [
+  {
+   "id": "li:4494885819",
+   "title": "Product Designer",
+   "company": "Spur",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-spur-4494885819",
+   "source": "LinkedIn",
+   "posted": "2026-12-01T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-02T14:38:39.719084+00:00"
+  },
+  {
+   "id": "li:4495172149",
+   "title": "UI/UX Designer — Websites & Mobile App (Experience  2–5 years)",
+   "company": "WAL▸L",
+   "location": "New Delhi, Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-%E2%80%94-websites-mobile-app-experience-2%E2%80%935-years-at-wal%E2%96%B8l-4495172149",
+   "source": "LinkedIn",
+   "posted": "2026-12-02T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-02T14:38:39.719084+00:00"
+  },
+  {
+   "id": "li:4497628132",
+   "title": "Product Designer (India)",
+   "company": "Cosm",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-india-at-cosm-4497628132",
+   "source": "LinkedIn",
+   "posted": "2026-12-02T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-02T14:38:39.719084+00:00"
+  },
   {
    "id": "li:4496332552",
    "title": "UI/UX Designer",
@@ -3600,39 +3636,6 @@
    "posted": "2026-11-06T00:00:00",
    "salary": "",
    "first_seen": "2026-11-06T08:48:29.589126+00:00"
-  },
-  {
-   "id": "li:4483534536",
-   "title": "Senior Product Designer",
-   "company": "INDmoney",
-   "location": "Bangalore Urban, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-indmoney-4483534536",
-   "source": "LinkedIn",
-   "posted": "2026-11-06T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-06T08:48:29.589126+00:00"
-  },
-  {
-   "id": "li:4486949679",
-   "title": "Senior Product UI/UX Designer",
-   "company": "Neo Media Group Ltd",
-   "location": "Noida, Uttar Pradesh, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-ui-ux-designer-at-neo-media-group-ltd-4486949679",
-   "source": "LinkedIn",
-   "posted": "2026-11-06T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-06T08:48:29.589126+00:00"
-  },
-  {
-   "id": "li:4487784192",
-   "title": "Product Designer",
-   "company": "House of PY Technologies",
-   "location": "Itanagar, Arunachal Pradesh, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-house-of-py-technologies-4487784192",
-   "source": "LinkedIn",
-   "posted": "2026-11-05T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-05T21:42:51.037997+00:00"
   }
  ],
  "email_pending": [
@@ -7155,6 +7158,39 @@
    "posted": "2026-12-01T00:00:00",
    "salary": "",
    "first_seen": "2026-12-01T01:25:59.524486+00:00"
+  },
+  {
+   "id": "li:4494885819",
+   "title": "Product Designer",
+   "company": "Spur",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-spur-4494885819",
+   "source": "LinkedIn",
+   "posted": "2026-12-01T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-02T14:38:39.719084+00:00"
+  },
+  {
+   "id": "li:4495172149",
+   "title": "UI/UX Designer — Websites & Mobile App (Experience  2–5 years)",
+   "company": "WAL▸L",
+   "location": "New Delhi, Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-%E2%80%94-websites-mobile-app-experience-2%E2%80%935-years-at-wal%E2%96%B8l-4495172149",
+   "source": "LinkedIn",
+   "posted": "2026-12-02T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-02T14:38:39.719084+00:00"
+  },
+  {
+   "id": "li:4497628132",
+   "title": "Product Designer (India)",
+   "company": "Cosm",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-india-at-cosm-4497628132",
+   "source": "LinkedIn",
+   "posted": "2026-12-02T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-02T14:38:39.719084+00:00"
   }
  ],
  "last_email_date": ""
