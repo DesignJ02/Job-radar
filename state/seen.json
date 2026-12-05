@@ -351,9 +351,45 @@
   "li:4497835902": "2026-12-03T16:52:24.850771+00:00",
   "li:4497512408": "2026-12-05T08:11:41.249836+00:00",
   "li:4497521503": "2026-12-05T08:11:41.249836+00:00",
-  "li:4497508631": "2026-12-05T08:11:41.249836+00:00"
+  "li:4497508631": "2026-12-05T08:11:41.249836+00:00",
+  "li:4498894720": "2026-12-05T17:12:30.893462+00:00",
+  "li:4497738012": "2026-12-05T17:12:30.893462+00:00",
+  "li:4497738031": "2026-12-05T17:12:30.893462+00:00"
  },
  "recent": [
+  {
+   "id": "li:4497738031",
+   "title": "UI/UX Designer",
+   "company": "Scoutit",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-scoutit-4497738031",
+   "source": "LinkedIn",
+   "posted": "2026-12-05T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T17:12:30.893462+00:00"
+  },
+  {
+   "id": "li:4497738012",
+   "title": "UI/UX Designer",
+   "company": "Arts To Hearts Project",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-arts-to-hearts-project-4497738012",
+   "source": "LinkedIn",
+   "posted": "2026-12-05T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T17:12:30.893462+00:00"
+  },
+  {
+   "id": "li:4498894720",
+   "title": "UI/UX Designer",
+   "company": "Raphe mPhibr",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-raphe-mphibr-4498894720",
+   "source": "LinkedIn",
+   "posted": "2026-12-05T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T17:12:30.893462+00:00"
+  },
   {
    "id": "li:4497508631",
    "title": "UX Designer",
@@ -3618,39 +3654,6 @@
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-paylocity-4477680252",
    "source": "LinkedIn",
    "posted": "2026-11-06T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-07T14:21:09.647434+00:00"
-  },
-  {
-   "id": "li:4118096029",
-   "title": "UI/UX Designer",
-   "company": "Skild AI",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-skild-ai-4118096029",
-   "source": "LinkedIn",
-   "posted": "2026-11-07T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-07T14:21:09.647434+00:00"
-  },
-  {
-   "id": "li:4488496932",
-   "title": "Ui Ux Product  Designer",
-   "company": "Lolly.com",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-product-designer-at-lolly-com-4488496932",
-   "source": "LinkedIn",
-   "posted": "2026-11-07T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-07T14:21:09.647434+00:00"
-  },
-  {
-   "id": "li:4486628819",
-   "title": "Website Developer- UI/ UX",
-   "company": "RadiantBiz Management Consultancy",
-   "location": "Delhi, India",
-   "url": "https://in.linkedin.com/jobs/view/website-developer-ui-ux-at-radiantbiz-management-consultancy-4486628819",
-   "source": "LinkedIn",
-   "posted": "2026-11-07T00:00:00",
    "salary": "",
    "first_seen": "2026-11-07T14:21:09.647434+00:00"
   }
@@ -7395,6 +7398,39 @@
    "posted": "2026-12-04T00:00:00",
    "salary": "",
    "first_seen": "2026-12-05T08:11:41.249836+00:00"
+  },
+  {
+   "id": "li:4497738031",
+   "title": "UI/UX Designer",
+   "company": "Scoutit",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-scoutit-4497738031",
+   "source": "LinkedIn",
+   "posted": "2026-12-05T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T17:12:30.893462+00:00"
+  },
+  {
+   "id": "li:4497738012",
+   "title": "UI/UX Designer",
+   "company": "Arts To Hearts Project",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-arts-to-hearts-project-4497738012",
+   "source": "LinkedIn",
+   "posted": "2026-12-05T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T17:12:30.893462+00:00"
+  },
+  {
+   "id": "li:4498894720",
+   "title": "UI/UX Designer",
+   "company": "Raphe mPhibr",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-raphe-mphibr-4498894720",
+   "source": "LinkedIn",
+   "posted": "2026-12-05T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T17:12:30.893462+00:00"
   }
  ],
  "last_email_date": ""
