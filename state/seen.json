@@ -348,9 +348,45 @@
   "li:4497153196": "2026-12-03T16:52:24.850771+00:00",
   "li:4495464422": "2026-12-03T16:52:24.850771+00:00",
   "li:4498160065": "2026-12-03T16:52:24.850771+00:00",
-  "li:4497835902": "2026-12-03T16:52:24.850771+00:00"
+  "li:4497835902": "2026-12-03T16:52:24.850771+00:00",
+  "li:4497512408": "2026-12-05T08:11:41.249836+00:00",
+  "li:4497521503": "2026-12-05T08:11:41.249836+00:00",
+  "li:4497508631": "2026-12-05T08:11:41.249836+00:00"
  },
  "recent": [
+  {
+   "id": "li:4497508631",
+   "title": "UX Designer",
+   "company": "JoVE",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-at-jove-4497508631",
+   "source": "LinkedIn",
+   "posted": "2026-12-04T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T08:11:41.249836+00:00"
+  },
+  {
+   "id": "li:4497521503",
+   "title": "Ui/Ux Designer",
+   "company": "BotLab Dynamics",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-botlab-dynamics-4497521503",
+   "source": "LinkedIn",
+   "posted": "2026-12-04T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T08:11:41.249836+00:00"
+  },
+  {
+   "id": "li:4497512408",
+   "title": "UX Designer",
+   "company": "JoVE",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-at-jove-4497512408",
+   "source": "LinkedIn",
+   "posted": "2026-12-04T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T08:11:41.249836+00:00"
+  },
   {
    "id": "li:4497835902",
    "title": "UI/UX Designer",
@@ -3617,39 +3653,6 @@
    "posted": "2026-11-07T00:00:00",
    "salary": "",
    "first_seen": "2026-11-07T14:21:09.647434+00:00"
-  },
-  {
-   "id": "li:4486622027",
-   "title": "Product Designer",
-   "company": "AppVentory",
-   "location": "Ahmedabad, Gujarat, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-appventory-4486622027",
-   "source": "LinkedIn",
-   "posted": "2026-11-07T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-07T07:37:57.564396+00:00"
-  },
-  {
-   "id": "li:4487375938",
-   "title": "User Experience Designer",
-   "company": "TTFA Academy",
-   "location": "Noida, Uttar Pradesh, India",
-   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-ttfa-academy-4487375938",
-   "source": "LinkedIn",
-   "posted": "2026-11-07T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-07T07:37:57.564396+00:00"
-  },
-  {
-   "id": "li:4488423703",
-   "title": "User Interface/User Experience Designer",
-   "company": "SalesForce-ad",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/user-interface-user-experience-designer-at-salesforce-ad-4488423703",
-   "source": "LinkedIn",
-   "posted": "2026-11-06T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-06T21:45:29.809032+00:00"
   }
  ],
  "email_pending": [
@@ -7359,6 +7362,39 @@
    "posted": "2026-12-03T00:00:00",
    "salary": "",
    "first_seen": "2026-12-03T16:52:24.850771+00:00"
+  },
+  {
+   "id": "li:4497508631",
+   "title": "UX Designer",
+   "company": "JoVE",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-at-jove-4497508631",
+   "source": "LinkedIn",
+   "posted": "2026-12-04T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T08:11:41.249836+00:00"
+  },
+  {
+   "id": "li:4497521503",
+   "title": "Ui/Ux Designer",
+   "company": "BotLab Dynamics",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-botlab-dynamics-4497521503",
+   "source": "LinkedIn",
+   "posted": "2026-12-04T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T08:11:41.249836+00:00"
+  },
+  {
+   "id": "li:4497512408",
+   "title": "UX Designer",
+   "company": "JoVE",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-at-jove-4497512408",
+   "source": "LinkedIn",
+   "posted": "2026-12-04T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-05T08:11:41.249836+00:00"
   }
  ],
  "last_email_date": ""
