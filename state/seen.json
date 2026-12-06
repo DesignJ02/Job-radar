@@ -354,9 +354,21 @@
   "li:4497508631": "2026-12-05T08:11:41.249836+00:00",
   "li:4498894720": "2026-12-05T17:12:30.893462+00:00",
   "li:4497738012": "2026-12-05T17:12:30.893462+00:00",
-  "li:4497738031": "2026-12-05T17:12:30.893462+00:00"
+  "li:4497738031": "2026-12-05T17:12:30.893462+00:00",
+  "li:4498924710": "2026-12-06T04:07:38.897082+00:00"
  },
  "recent": [
+  {
+   "id": "li:4498924710",
+   "title": "UI/UX Designer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+   "company": "HONHR",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4498924710",
+   "source": "LinkedIn",
+   "posted": "2026-12-06T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-06T04:07:38.897082+00:00"
+  },
   {
    "id": "li:4497738031",
    "title": "UI/UX Designer",
@@ -3645,17 +3657,6 @@
    "posted": "2026-11-07T00:00:00",
    "salary": "",
    "first_seen": "2026-11-08T01:44:04.081614+00:00"
-  },
-  {
-   "id": "li:4477680252",
-   "title": "Senior Product Designer",
-   "company": "Paylocity",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-paylocity-4477680252",
-   "source": "LinkedIn",
-   "posted": "2026-11-06T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-07T14:21:09.647434+00:00"
   }
  ],
  "email_pending": [
@@ -7431,6 +7432,17 @@
    "posted": "2026-12-05T00:00:00",
    "salary": "",
    "first_seen": "2026-12-05T17:12:30.893462+00:00"
+  },
+  {
+   "id": "li:4498924710",
+   "title": "UI/UX Designer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+   "company": "HONHR",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4498924710",
+   "source": "LinkedIn",
+   "posted": "2026-12-06T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-06T04:07:38.897082+00:00"
   }
  ],
  "last_email_date": ""
