@@ -355,9 +355,21 @@
   "li:4498894720": "2026-12-05T17:12:30.893462+00:00",
   "li:4497738012": "2026-12-05T17:12:30.893462+00:00",
   "li:4497738031": "2026-12-05T17:12:30.893462+00:00",
-  "li:4498924710": "2026-12-06T04:07:38.897082+00:00"
+  "li:4498924710": "2026-12-06T04:07:38.897082+00:00",
+  "li:4498621412": "2026-12-08T01:55:06.425688+00:00"
  },
  "recent": [
+  {
+   "id": "li:4498621412",
+   "title": "Product Designer – UI/UX",
+   "company": "Kwan Ventures",
+   "location": "Greater Delhi Area",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-%E2%80%93-ui-ux-at-kwan-ventures-4498621412",
+   "source": "LinkedIn",
+   "posted": "2026-12-07T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-08T01:55:06.425688+00:00"
+  },
   {
    "id": "li:4498924710",
    "title": "UI/UX Designer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
@@ -3642,17 +3654,6 @@
    "company": "Linde",
    "location": "Bengaluru, Karnataka, India",
    "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-ai-hub-at-linde-4463107633",
-   "source": "LinkedIn",
-   "posted": "2026-11-07T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-08T01:44:04.081614+00:00"
-  },
-  {
-   "id": "li:4461103201",
-   "title": "Senior UI / UX Designer - AI Hub",
-   "company": "Linde@India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-ai-hub-at-linde%40india-4461103201",
    "source": "LinkedIn",
    "posted": "2026-11-07T00:00:00",
    "salary": "",
@@ -7443,6 +7444,17 @@
    "posted": "2026-12-06T00:00:00",
    "salary": "",
    "first_seen": "2026-12-06T04:07:38.897082+00:00"
+  },
+  {
+   "id": "li:4498621412",
+   "title": "Product Designer – UI/UX",
+   "company": "Kwan Ventures",
+   "location": "Greater Delhi Area",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-%E2%80%93-ui-ux-at-kwan-ventures-4498621412",
+   "source": "LinkedIn",
+   "posted": "2026-12-07T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-08T01:55:06.425688+00:00"
   }
  ],
  "last_email_date": ""
