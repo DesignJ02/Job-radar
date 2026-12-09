@@ -363,9 +363,33 @@
   "li:4500042592": "2026-12-08T23:46:13.991034+00:00",
   "li:4500067451": "2026-12-08T23:46:13.991034+00:00",
   "li:4499041626": "2026-12-08T23:46:13.991034+00:00",
-  "li:4497463336": "2026-12-08T23:46:13.991034+00:00"
+  "li:4497463336": "2026-12-08T23:46:13.991034+00:00",
+  "li:4499321211": "2026-12-09T23:48:43.534347+00:00",
+  "li:4497961454": "2026-12-09T23:48:43.534347+00:00"
  },
  "recent": [
+  {
+   "id": "li:4497961454",
+   "title": "Product Designer",
+   "company": "IndieFolio",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-indiefolio-4497961454",
+   "source": "LinkedIn",
+   "posted": "2026-12-09T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-09T23:48:43.534347+00:00"
+  },
+  {
+   "id": "li:4499321211",
+   "title": "Product Designer",
+   "company": "FylFlix | WFYI Technology",
+   "location": "New Delhi, Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-fylflix-wfyi-technology-4499321211",
+   "source": "LinkedIn",
+   "posted": "2026-12-09T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-09T23:48:43.534347+00:00"
+  },
   {
    "id": "li:4497463336",
    "title": "UI/UX logo designer",
@@ -3643,28 +3667,6 @@
    "posted": "2026-11-09T00:00:00",
    "salary": "",
    "first_seen": "2026-11-09T10:06:41.462302+00:00"
-  },
-  {
-   "id": "li:4487634639",
-   "title": "User Experience Designer",
-   "company": "Zetheta Algorithms Private Limited",
-   "location": "India",
-   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-zetheta-algorithms-private-limited-4487634639",
-   "source": "LinkedIn",
-   "posted": "2026-11-08T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-08T19:15:24.476440+00:00"
-  },
-  {
-   "id": "li:4486658816",
-   "title": "UI/UX Designer - MacBook Required | $50-$60/Hour",
-   "company": "Hirely",
-   "location": "India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-macbook-required-%2450-%2460-hour-at-hirely-4486658816",
-   "source": "LinkedIn",
-   "posted": "2026-11-08T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-08T19:15:24.476440+00:00"
   }
  ],
  "email_pending": [
@@ -7539,6 +7541,28 @@
    "posted": "2026-12-08T00:00:00",
    "salary": "",
    "first_seen": "2026-12-08T23:46:13.991034+00:00"
+  },
+  {
+   "id": "li:4497961454",
+   "title": "Product Designer",
+   "company": "IndieFolio",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-indiefolio-4497961454",
+   "source": "LinkedIn",
+   "posted": "2026-12-09T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-09T23:48:43.534347+00:00"
+  },
+  {
+   "id": "li:4499321211",
+   "title": "Product Designer",
+   "company": "FylFlix | WFYI Technology",
+   "location": "New Delhi, Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-fylflix-wfyi-technology-4499321211",
+   "source": "LinkedIn",
+   "posted": "2026-12-09T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-09T23:48:43.534347+00:00"
   }
  ],
  "last_email_date": ""
