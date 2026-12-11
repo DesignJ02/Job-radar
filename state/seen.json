@@ -365,9 +365,141 @@
   "li:4499041626": "2026-12-08T23:46:13.991034+00:00",
   "li:4497463336": "2026-12-08T23:46:13.991034+00:00",
   "li:4499321211": "2026-12-09T23:48:43.534347+00:00",
-  "li:4497961454": "2026-12-09T23:48:43.534347+00:00"
+  "li:4497961454": "2026-12-09T23:48:43.534347+00:00",
+  "li:4501321108": "2026-12-11T06:01:47.454531+00:00",
+  "li:4500111029": "2026-12-11T06:01:47.454531+00:00",
+  "li:4499107766": "2026-12-11T06:01:47.454531+00:00",
+  "li:4500667625": "2026-12-11T06:01:47.454531+00:00",
+  "li:4499697265": "2026-12-11T06:01:47.454531+00:00",
+  "li:4500677853": "2026-12-11T06:01:47.454531+00:00",
+  "li:4500662687": "2026-12-11T06:01:47.454531+00:00",
+  "li:4500861723": "2026-12-11T06:01:47.454531+00:00",
+  "li:4500814729": "2026-12-11T06:01:47.454531+00:00",
+  "li:4498368589": "2026-12-11T06:01:47.454531+00:00",
+  "li:4498393871": "2026-12-11T06:01:47.454531+00:00"
  },
  "recent": [
+  {
+   "id": "li:4498393871",
+   "title": "User Experience Designer",
+   "company": "JoinOneInfo",
+   "location": "Greater Hyderabad Area",
+   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-joinoneinfo-4498393871",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4498368589",
+   "title": "Product Designer",
+   "company": "Famyo",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-famyo-4498368589",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500814729",
+   "title": "Product Designer",
+   "company": "slice",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-slice-4500814729",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500861723",
+   "title": "Senior UX Designer",
+   "company": "Itron, Inc.",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-at-itron-inc-4500861723",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500662687",
+   "title": "Senior Product Designer",
+   "company": "PW (PhysicsWallah)",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-pw-physicswallah-4500662687",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500677853",
+   "title": "Senior User Experience Designer II",
+   "company": "Schneider Electric",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-ii-at-schneider-electric-4500677853",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4499697265",
+   "title": "UI/UX Designer",
+   "company": "Design Dimensions",
+   "location": "South Delhi, Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-design-dimensions-4499697265",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500667625",
+   "title": "Senior Product Designer",
+   "company": "PW (PhysicsWallah)",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-pw-physicswallah-4500667625",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4499107766",
+   "title": "Product Designer (Design + Code)",
+   "company": "TinyPal",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-design-%2B-code-at-tinypal-4499107766",
+   "source": "LinkedIn",
+   "posted": "2026-12-11T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500111029",
+   "title": "Product Designer II",
+   "company": "Design Tokri",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-ii-at-design-tokri-4500111029",
+   "source": "LinkedIn",
+   "posted": "2026-12-11T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4501321108",
+   "title": "Senior Product Designer",
+   "company": "TalentXO",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-talentxo-4501321108",
+   "source": "LinkedIn",
+   "posted": "2026-12-11T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
   {
    "id": "li:4497961454",
    "title": "Product Designer",
@@ -3546,127 +3678,6 @@
    "posted": "2026-11-10T00:00:00",
    "salary": "",
    "first_seen": "2026-11-10T18:16:18.810160+00:00"
-  },
-  {
-   "id": "li:4488311455",
-   "title": "UI UX Designer",
-   "company": "ClearancePort",
-   "location": "Delhi, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-clearanceport-4488311455",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T18:16:18.810160+00:00"
-  },
-  {
-   "id": "li:4487452734",
-   "title": "Senior UI/UX Designer, Motion and Interaction",
-   "company": "EduBridge Learning",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-motion-and-interaction-at-edubridge-learning-4487452734",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T10:40:57.408671+00:00"
-  },
-  {
-   "id": "li:4486970049",
-   "title": "UI/UX Designer",
-   "company": "Kickstart Digital",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-kickstart-digital-4486970049",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T10:40:57.408671+00:00"
-  },
-  {
-   "id": "li:4487444592",
-   "title": "Senior UX Designer",
-   "company": "MoxiWorks",
-   "location": "Pune City, Maharashtra, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-at-moxiworks-4487444592",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T10:40:57.408671+00:00"
-  },
-  {
-   "id": "li:4487462799",
-   "title": "UI/UX Designer",
-   "company": "ThoughtSol Infotech Ltd.",
-   "location": "Noida, Uttar Pradesh, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-thoughtsol-infotech-ltd-4487462799",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T10:40:57.408671+00:00"
-  },
-  {
-   "id": "li:4477884157",
-   "title": "Senior Product Designer",
-   "company": "EarnIn",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-earnin-4477884157",
-   "source": "LinkedIn",
-   "posted": "2026-11-09T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T02:55:54.954412+00:00"
-  },
-  {
-   "id": "li:4433135343",
-   "title": "Senior Product Designer",
-   "company": "NOV",
-   "location": "Kochi, Kerala, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-nov-4433135343",
-   "source": "LinkedIn",
-   "posted": "2026-11-09T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-09T20:41:18.901630+00:00"
-  },
-  {
-   "id": "li:4487153483",
-   "title": "Product UX Designer",
-   "company": "Duruper",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/product-ux-designer-at-duruper-4487153483",
-   "source": "LinkedIn",
-   "posted": "2026-11-09T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-09T20:41:18.901630+00:00"
-  },
-  {
-   "id": "li:4487674928",
-   "title": "#ACN  I&P - GN - SONG - AI & Data - Service - UI/UX - Consultant",
-   "company": "Archer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/%23acn-i-p-gn-song-ai-data-service-ui-ux-consultant-at-archer-4487674928",
-   "source": "LinkedIn",
-   "posted": "2026-11-09T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-09T10:06:41.462302+00:00"
-  },
-  {
-   "id": "li:4487687542",
-   "title": "Product Designer",
-   "company": "Leadrat Real Estate CRM - Dubai | India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-leadrat-real-estate-crm-dubai-india-4487687542",
-   "source": "LinkedIn",
-   "posted": "2026-11-09T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-09T10:06:41.462302+00:00"
-  },
-  {
-   "id": "li:4487689229",
-   "title": "UI/UX Designer",
-   "company": "Sekeron",
-   "location": "New Delhi, Delhi, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-sekeron-4487689229",
-   "source": "LinkedIn",
-   "posted": "2026-11-09T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-09T10:06:41.462302+00:00"
   }
  ],
  "email_pending": [
@@ -7563,6 +7574,127 @@
    "posted": "2026-12-09T00:00:00",
    "salary": "",
    "first_seen": "2026-12-09T23:48:43.534347+00:00"
+  },
+  {
+   "id": "li:4498393871",
+   "title": "User Experience Designer",
+   "company": "JoinOneInfo",
+   "location": "Greater Hyderabad Area",
+   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-joinoneinfo-4498393871",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4498368589",
+   "title": "Product Designer",
+   "company": "Famyo",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-famyo-4498368589",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500814729",
+   "title": "Product Designer",
+   "company": "slice",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-slice-4500814729",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500861723",
+   "title": "Senior UX Designer",
+   "company": "Itron, Inc.",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-at-itron-inc-4500861723",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500662687",
+   "title": "Senior Product Designer",
+   "company": "PW (PhysicsWallah)",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-pw-physicswallah-4500662687",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500677853",
+   "title": "Senior User Experience Designer II",
+   "company": "Schneider Electric",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-ii-at-schneider-electric-4500677853",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4499697265",
+   "title": "UI/UX Designer",
+   "company": "Design Dimensions",
+   "location": "South Delhi, Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-design-dimensions-4499697265",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500667625",
+   "title": "Senior Product Designer",
+   "company": "PW (PhysicsWallah)",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-pw-physicswallah-4500667625",
+   "source": "LinkedIn",
+   "posted": "2026-12-10T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4499107766",
+   "title": "Product Designer (Design + Code)",
+   "company": "TinyPal",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-design-%2B-code-at-tinypal-4499107766",
+   "source": "LinkedIn",
+   "posted": "2026-12-11T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500111029",
+   "title": "Product Designer II",
+   "company": "Design Tokri",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-ii-at-design-tokri-4500111029",
+   "source": "LinkedIn",
+   "posted": "2026-12-11T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4501321108",
+   "title": "Senior Product Designer",
+   "company": "TalentXO",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-talentxo-4501321108",
+   "source": "LinkedIn",
+   "posted": "2026-12-11T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-11T06:01:47.454531+00:00"
   }
  ],
  "last_email_date": ""
