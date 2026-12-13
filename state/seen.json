@@ -376,9 +376,33 @@
   "li:4500861723": "2026-12-11T06:01:47.454531+00:00",
   "li:4500814729": "2026-12-11T06:01:47.454531+00:00",
   "li:4498368589": "2026-12-11T06:01:47.454531+00:00",
-  "li:4498393871": "2026-12-11T06:01:47.454531+00:00"
+  "li:4498393871": "2026-12-11T06:01:47.454531+00:00",
+  "li:4500582738": "2026-12-13T04:46:08.285620+00:00",
+  "li:4500565788": "2026-12-13T04:46:08.285620+00:00"
  },
  "recent": [
+  {
+   "id": "li:4500565788",
+   "title": "Product Designer",
+   "company": "YesMadam",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-yesmadam-4500565788",
+   "source": "LinkedIn",
+   "posted": "2026-12-12T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-13T04:46:08.285620+00:00"
+  },
+  {
+   "id": "li:4500582738",
+   "title": "Product Designer",
+   "company": "Pawbud Health",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-pawbud-health-4500582738",
+   "source": "LinkedIn",
+   "posted": "2026-12-12T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-13T04:46:08.285620+00:00"
+  },
   {
    "id": "li:4498393871",
    "title": "User Experience Designer",
@@ -3652,28 +3676,6 @@
    "company": "Google",
    "location": "Bengaluru, Karnataka, India",
    "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-google-pay-india-at-google-4488378026",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T18:16:18.810160+00:00"
-  },
-  {
-   "id": "li:4488323376",
-   "title": "UI/UX Designer (20 LPA) (AI)",
-   "company": "Jumbo Consulting",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-20-lpa-ai-at-jumbo-consulting-4488323376",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T18:16:18.810160+00:00"
-  },
-  {
-   "id": "li:4486967267",
-   "title": "Product Designer (Home and Decor)",
-   "company": "Lovedwell",
-   "location": "Noida, Uttar Pradesh, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-home-and-decor-at-lovedwell-4486967267",
    "source": "LinkedIn",
    "posted": "2026-11-10T00:00:00",
    "salary": "",
@@ -7695,6 +7697,28 @@
    "posted": "2026-12-11T00:00:00",
    "salary": "",
    "first_seen": "2026-12-11T06:01:47.454531+00:00"
+  },
+  {
+   "id": "li:4500565788",
+   "title": "Product Designer",
+   "company": "YesMadam",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-yesmadam-4500565788",
+   "source": "LinkedIn",
+   "posted": "2026-12-12T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-13T04:46:08.285620+00:00"
+  },
+  {
+   "id": "li:4500582738",
+   "title": "Product Designer",
+   "company": "Pawbud Health",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-pawbud-health-4500582738",
+   "source": "LinkedIn",
+   "posted": "2026-12-12T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-13T04:46:08.285620+00:00"
   }
  ],
  "last_email_date": ""
