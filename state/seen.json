@@ -378,9 +378,21 @@
   "li:4498368589": "2026-12-11T06:01:47.454531+00:00",
   "li:4498393871": "2026-12-11T06:01:47.454531+00:00",
   "li:4500582738": "2026-12-13T04:46:08.285620+00:00",
-  "li:4500565788": "2026-12-13T04:46:08.285620+00:00"
+  "li:4500565788": "2026-12-13T04:46:08.285620+00:00",
+  "li:4501916838": "2026-12-14T08:45:29.646032+00:00"
  },
  "recent": [
+  {
+   "id": "li:4501916838",
+   "title": "UX Designer I / II",
+   "company": "MakeMyTrip",
+   "location": "Gurgaon, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-i-ii-at-makemytrip-4501916838",
+   "source": "LinkedIn",
+   "posted": "2026-12-14T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-14T08:45:29.646032+00:00"
+  },
   {
    "id": "li:4500565788",
    "title": "Product Designer",
@@ -3665,17 +3677,6 @@
    "company": "Accenture in India",
    "location": "Bengaluru, Karnataka, India",
    "url": "https://in.linkedin.com/jobs/view/%23acn-i-p-gn-song-ai-data-service-ui-ux-consultant-at-accenture-in-india-4476309516",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-10T18:16:18.810160+00:00"
-  },
-  {
-   "id": "li:4488378026",
-   "title": "Senior UX Designer, Google Pay India",
-   "company": "Google",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-google-pay-india-at-google-4488378026",
    "source": "LinkedIn",
    "posted": "2026-11-10T00:00:00",
    "salary": "",
@@ -7719,6 +7720,17 @@
    "posted": "2026-12-12T00:00:00",
    "salary": "",
    "first_seen": "2026-12-13T04:46:08.285620+00:00"
+  },
+  {
+   "id": "li:4501916838",
+   "title": "UX Designer I / II",
+   "company": "MakeMyTrip",
+   "location": "Gurgaon, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-i-ii-at-makemytrip-4501916838",
+   "source": "LinkedIn",
+   "posted": "2026-12-14T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-14T08:45:29.646032+00:00"
   }
  ],
  "last_email_date": ""
