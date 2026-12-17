@@ -384,9 +384,21 @@
   "li:4502120104": "2026-12-16T13:01:59.146771+00:00",
   "li:4502708427": "2026-12-16T13:01:59.146771+00:00",
   "li:4501490348": "2026-12-16T13:01:59.146771+00:00",
-  "li:4501842457": "2026-12-16T13:01:59.146771+00:00"
+  "li:4501842457": "2026-12-16T13:01:59.146771+00:00",
+  "li:4502314461": "2026-12-17T01:55:29.855434+00:00"
  },
  "recent": [
+  {
+   "id": "li:4502314461",
+   "title": "Product Designer - Social Media",
+   "company": "Stealth Startup || Delaware - Delhi",
+   "location": "Delhi, Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-social-media-at-stealth-startup-delaware-delhi-4502314461",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-17T01:55:29.855434+00:00"
+  },
   {
    "id": "li:4501842457",
    "title": "UX Designer",
@@ -3671,17 +3683,6 @@
    "company": "Flexing It®",
    "location": "Bengaluru, Karnataka, India",
    "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-flexing-it%C2%AE-4489463980",
-   "source": "LinkedIn",
-   "posted": "2026-11-10T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-11T03:00:06.466663+00:00"
-  },
-  {
-   "id": "li:4459958590",
-   "title": "Product Designer II",
-   "company": "Nielsen",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-ii-at-nielsen-4459958590",
    "source": "LinkedIn",
    "posted": "2026-11-10T00:00:00",
    "salary": "",
@@ -7791,6 +7792,17 @@
    "posted": "2026-12-16T00:00:00",
    "salary": "",
    "first_seen": "2026-12-16T13:01:59.146771+00:00"
+  },
+  {
+   "id": "li:4502314461",
+   "title": "Product Designer - Social Media",
+   "company": "Stealth Startup || Delaware - Delhi",
+   "location": "Delhi, Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-social-media-at-stealth-startup-delaware-delhi-4502314461",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-17T01:55:29.855434+00:00"
   }
  ],
  "last_email_date": ""
