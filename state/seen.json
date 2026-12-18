@@ -387,9 +387,57 @@
   "li:4501842457": "2026-12-16T13:01:59.146771+00:00",
   "li:4502314461": "2026-12-17T01:55:29.855434+00:00",
   "li:4502149306": "2026-12-17T07:57:30.863693+00:00",
-  "li:4501668043": "2026-12-17T07:57:30.863693+00:00"
+  "li:4501668043": "2026-12-17T07:57:30.863693+00:00",
+  "li:4502345500": "2026-12-18T01:57:26.774485+00:00",
+  "li:4502374405": "2026-12-18T01:57:26.774485+00:00",
+  "li:4503474620": "2026-12-18T01:57:26.774485+00:00",
+  "li:4501659589": "2026-12-18T01:57:26.774485+00:00"
  },
  "recent": [
+  {
+   "id": "li:4501659589",
+   "title": "Mid-Level Product Designer",
+   "company": "Terralogic",
+   "location": "Greater Bengaluru Area",
+   "url": "https://in.linkedin.com/jobs/view/mid-level-product-designer-at-terralogic-4501659589",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T01:57:26.774485+00:00"
+  },
+  {
+   "id": "li:4503474620",
+   "title": "Mid-Level Product Designer",
+   "company": "Terralogic",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/mid-level-product-designer-at-terralogic-4503474620",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T01:57:26.774485+00:00"
+  },
+  {
+   "id": "li:4502374405",
+   "title": "UI/UX Designer",
+   "company": "Virya Autonomous Technologies",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-virya-autonomous-technologies-4502374405",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T01:57:26.774485+00:00"
+  },
+  {
+   "id": "li:4502345500",
+   "title": "Product Designer",
+   "company": "Design Tokri",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-design-tokri-4502345500",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T01:57:26.774485+00:00"
+  },
   {
    "id": "li:4501668043",
    "title": "Product Designer",
@@ -3645,50 +3693,6 @@
    "posted": "2026-11-11T00:00:00",
    "salary": "",
    "first_seen": "2026-11-11T18:02:35.955239+00:00"
-  },
-  {
-   "id": "li:4488673278",
-   "title": "Senior UI/UX Designer",
-   "company": "Proeze",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-at-proeze-4488673278",
-   "source": "LinkedIn",
-   "posted": "2026-11-11T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-11T10:35:52.350433+00:00"
-  },
-  {
-   "id": "li:4471285756",
-   "title": "Senior Product Designer",
-   "company": "Qualys",
-   "location": "Pune Division, Maharashtra, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-qualys-4471285756",
-   "source": "LinkedIn",
-   "posted": "2026-11-11T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-11T10:35:52.350433+00:00"
-  },
-  {
-   "id": "li:4454280482",
-   "title": "User Experience Designer",
-   "company": "Trane Technologies",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-trane-technologies-4454280482",
-   "source": "LinkedIn",
-   "posted": "2026-11-11T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-11T10:35:52.350433+00:00"
-  },
-  {
-   "id": "li:4487893858",
-   "title": "uiux designer",
-   "company": "Swa:aha",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://in.linkedin.com/jobs/view/uiux-designer-at-swa-aha-4487893858",
-   "source": "LinkedIn",
-   "posted": "2026-11-11T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-11T10:35:52.350433+00:00"
   }
  ],
  "email_pending": [
@@ -7827,6 +7831,50 @@
    "posted": "2026-12-17T00:00:00",
    "salary": "",
    "first_seen": "2026-12-17T07:57:30.863693+00:00"
+  },
+  {
+   "id": "li:4501659589",
+   "title": "Mid-Level Product Designer",
+   "company": "Terralogic",
+   "location": "Greater Bengaluru Area",
+   "url": "https://in.linkedin.com/jobs/view/mid-level-product-designer-at-terralogic-4501659589",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T01:57:26.774485+00:00"
+  },
+  {
+   "id": "li:4503474620",
+   "title": "Mid-Level Product Designer",
+   "company": "Terralogic",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/mid-level-product-designer-at-terralogic-4503474620",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T01:57:26.774485+00:00"
+  },
+  {
+   "id": "li:4502374405",
+   "title": "UI/UX Designer",
+   "company": "Virya Autonomous Technologies",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-virya-autonomous-technologies-4502374405",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T01:57:26.774485+00:00"
+  },
+  {
+   "id": "li:4502345500",
+   "title": "Product Designer",
+   "company": "Design Tokri",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-design-tokri-4502345500",
+   "source": "LinkedIn",
+   "posted": "2026-12-17T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T01:57:26.774485+00:00"
   }
  ],
  "last_email_date": ""
