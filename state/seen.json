@@ -401,9 +401,57 @@
   "li:4503964605": "2026-12-18T14:26:45.463161+00:00",
   "li:4503959575": "2026-12-18T14:26:45.463161+00:00",
   "li:4503933779": "2026-12-18T14:26:45.463161+00:00",
-  "li:4502095515": "2026-12-18T14:26:45.463161+00:00"
+  "li:4502095515": "2026-12-18T14:26:45.463161+00:00",
+  "li:4502977391": "2026-12-18T22:44:18.533852+00:00",
+  "li:4504113984": "2026-12-18T22:44:18.533852+00:00",
+  "li:4504166815": "2026-12-18T22:44:18.533852+00:00",
+  "li:4504116937": "2026-12-18T22:44:18.533852+00:00"
  },
  "recent": [
+  {
+   "id": "li:4504116937",
+   "title": "Specialist, UX/UI Design",
+   "company": "MSD",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/specialist-ux-ui-design-at-msd-4504116937",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T22:44:18.533852+00:00"
+  },
+  {
+   "id": "li:4504166815",
+   "title": "TE - 1546 Senior Product Designer (UI/UX)",
+   "company": "Softobiz",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/te-1546-senior-product-designer-ui-ux-at-softobiz-4504166815",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T22:44:18.533852+00:00"
+  },
+  {
+   "id": "li:4504113984",
+   "title": "Senior Specialist, UX/UI Design",
+   "company": "MSD",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-specialist-ux-ui-design-at-msd-4504113984",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T22:44:18.533852+00:00"
+  },
+  {
+   "id": "li:4502977391",
+   "title": "Senior Product Designer",
+   "company": "Expedia Group",
+   "location": "Gurgaon, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-expedia-group-4502977391",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T22:44:18.533852+00:00"
+  },
   {
    "id": "li:4502095515",
    "title": "Senior Product Designer",
@@ -3659,50 +3707,6 @@
    "posted": "2026-11-12T00:00:00",
    "salary": "",
    "first_seen": "2026-11-12T16:18:21.839222+00:00"
-  },
-  {
-   "id": "li:4488658956",
-   "title": "UI/UX Designer - Prototypes, Wireframing, Adobe XD",
-   "company": "Violet Info",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-prototypes-wireframing-adobe-xd-at-violet-info-4488658956",
-   "source": "LinkedIn",
-   "posted": "2026-11-11T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T07:43:28.536157+00:00"
-  },
-  {
-   "id": "li:4489061843",
-   "title": "AI interaction designer",
-   "company": "Infosys",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/ai-interaction-designer-at-infosys-4489061843",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T07:43:28.536157+00:00"
-  },
-  {
-   "id": "li:4489058598",
-   "title": "UI/UX Designer",
-   "company": "Savvy Signature",
-   "location": "Gurugram, Haryana, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-savvy-signature-4489058598",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T07:43:28.536157+00:00"
-  },
-  {
-   "id": "li:4489008843",
-   "title": "UI UX Designer",
-   "company": "HOSHŌ DIGITAL",
-   "location": "Indore, Madhya Pradesh, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-hosh%C5%8D-digital-4489008843",
-   "source": "LinkedIn",
-   "posted": "2026-11-11T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-11T18:02:35.955239+00:00"
   }
  ],
  "email_pending": [
@@ -7995,6 +7999,50 @@
    "posted": "2026-12-18T00:00:00",
    "salary": "",
    "first_seen": "2026-12-18T14:26:45.463161+00:00"
+  },
+  {
+   "id": "li:4504116937",
+   "title": "Specialist, UX/UI Design",
+   "company": "MSD",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/specialist-ux-ui-design-at-msd-4504116937",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T22:44:18.533852+00:00"
+  },
+  {
+   "id": "li:4504166815",
+   "title": "TE - 1546 Senior Product Designer (UI/UX)",
+   "company": "Softobiz",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/te-1546-senior-product-designer-ui-ux-at-softobiz-4504166815",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T22:44:18.533852+00:00"
+  },
+  {
+   "id": "li:4504113984",
+   "title": "Senior Specialist, UX/UI Design",
+   "company": "MSD",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-specialist-ux-ui-design-at-msd-4504113984",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T22:44:18.533852+00:00"
+  },
+  {
+   "id": "li:4502977391",
+   "title": "Senior Product Designer",
+   "company": "Expedia Group",
+   "location": "Gurgaon, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-expedia-group-4502977391",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-18T22:44:18.533852+00:00"
   }
  ],
  "last_email_date": ""
