@@ -406,9 +406,57 @@
   "li:4504113984": "2026-12-18T22:44:18.533852+00:00",
   "li:4504166815": "2026-12-18T22:44:18.533852+00:00",
   "li:4504116937": "2026-12-18T22:44:18.533852+00:00",
-  "li:4504314825": "2026-12-19T06:58:33.232993+00:00"
+  "li:4504314825": "2026-12-19T06:58:33.232993+00:00",
+  "li:4503352330": "2026-12-19T17:28:31.665882+00:00",
+  "li:4494212168": "2026-12-19T17:28:31.665882+00:00",
+  "li:4502590458": "2026-12-19T17:28:31.665882+00:00",
+  "li:4502985080": "2026-12-19T17:28:31.665882+00:00"
  },
  "recent": [
+  {
+   "id": "li:4502985080",
+   "title": "Senior Product Designer",
+   "company": "Expedia Group",
+   "location": "Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-expedia-group-4502985080",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T17:28:31.665882+00:00"
+  },
+  {
+   "id": "li:4502590458",
+   "title": "UI/UX Designer",
+   "company": "Aliens Tattoo",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-aliens-tattoo-4502590458",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T17:28:31.665882+00:00"
+  },
+  {
+   "id": "li:4494212168",
+   "title": "Senior User Experience Designer - Security",
+   "company": "N-able",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-security-at-n-able-4494212168",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T17:28:31.665882+00:00"
+  },
+  {
+   "id": "li:4503352330",
+   "title": "Senior UI/UX Designer & Digital Product Designer",
+   "company": "Bluethread Brands",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-digital-product-designer-at-bluethread-brands-4503352330",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T17:28:31.665882+00:00"
+  },
   {
    "id": "li:4504314825",
    "title": "Senior Product Designer",
@@ -3660,50 +3708,6 @@
    "company": "ViscoTrack",
    "location": "Greater Bengaluru Area",
    "url": "https://in.linkedin.com/jobs/view/product-designer-at-viscotrack-4489092349",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T16:18:21.839222+00:00"
-  },
-  {
-   "id": "li:4490363554",
-   "title": "Senior User Experience Designer",
-   "company": "Akamai Technologies",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-at-akamai-technologies-4490363554",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T16:18:21.839222+00:00"
-  },
-  {
-   "id": "li:4488524047",
-   "title": "UX Designer III",
-   "company": "Zemoso Technologies",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/ux-designer-iii-at-zemoso-technologies-4488524047",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T16:18:21.839222+00:00"
-  },
-  {
-   "id": "li:4482094096",
-   "title": "Senior UX Designer",
-   "company": "Automation Anywhere",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-at-automation-anywhere-4482094096",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T16:18:21.839222+00:00"
-  },
-  {
-   "id": "li:4454261654",
-   "title": "User Experience Designer",
-   "company": "Trane Technologies",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-trane-technologies-4454261654",
    "source": "LinkedIn",
    "posted": "2026-11-12T00:00:00",
    "salary": "",
@@ -8055,6 +8059,50 @@
    "posted": "2026-12-19T00:00:00",
    "salary": "",
    "first_seen": "2026-12-19T06:58:33.232993+00:00"
+  },
+  {
+   "id": "li:4502985080",
+   "title": "Senior Product Designer",
+   "company": "Expedia Group",
+   "location": "Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-expedia-group-4502985080",
+   "source": "LinkedIn",
+   "posted": "2026-12-18T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T17:28:31.665882+00:00"
+  },
+  {
+   "id": "li:4502590458",
+   "title": "UI/UX Designer",
+   "company": "Aliens Tattoo",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-aliens-tattoo-4502590458",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T17:28:31.665882+00:00"
+  },
+  {
+   "id": "li:4494212168",
+   "title": "Senior User Experience Designer - Security",
+   "company": "N-able",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-security-at-n-able-4494212168",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T17:28:31.665882+00:00"
+  },
+  {
+   "id": "li:4503352330",
+   "title": "Senior UI/UX Designer & Digital Product Designer",
+   "company": "Bluethread Brands",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-digital-product-designer-at-bluethread-brands-4503352330",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T17:28:31.665882+00:00"
   }
  ],
  "last_email_date": ""
