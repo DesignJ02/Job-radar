@@ -405,9 +405,21 @@
   "li:4502977391": "2026-12-18T22:44:18.533852+00:00",
   "li:4504113984": "2026-12-18T22:44:18.533852+00:00",
   "li:4504166815": "2026-12-18T22:44:18.533852+00:00",
-  "li:4504116937": "2026-12-18T22:44:18.533852+00:00"
+  "li:4504116937": "2026-12-18T22:44:18.533852+00:00",
+  "li:4504314825": "2026-12-19T06:58:33.232993+00:00"
  },
  "recent": [
+  {
+   "id": "li:4504314825",
+   "title": "Senior Product Designer",
+   "company": "TalentXO",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-talentxo-4504314825",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T06:58:33.232993+00:00"
+  },
   {
    "id": "li:4504116937",
    "title": "Specialist, UX/UI Design",
@@ -3692,17 +3704,6 @@
    "company": "Trane Technologies",
    "location": "Bengaluru East, Karnataka, India",
    "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-trane-technologies-4454261654",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T16:18:21.839222+00:00"
-  },
-  {
-   "id": "li:4489086454",
-   "title": "UI/UX Designer",
-   "company": "Grade Capital",
-   "location": "Gurugram, Haryana, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-grade-capital-4489086454",
    "source": "LinkedIn",
    "posted": "2026-11-12T00:00:00",
    "salary": "",
@@ -8043,6 +8044,17 @@
    "posted": "2026-12-18T00:00:00",
    "salary": "",
    "first_seen": "2026-12-18T22:44:18.533852+00:00"
+  },
+  {
+   "id": "li:4504314825",
+   "title": "Senior Product Designer",
+   "company": "TalentXO",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-talentxo-4504314825",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T06:58:33.232993+00:00"
   }
  ],
  "last_email_date": ""
