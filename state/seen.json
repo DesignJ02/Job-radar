@@ -410,9 +410,21 @@
   "li:4503352330": "2026-12-19T17:28:31.665882+00:00",
   "li:4494212168": "2026-12-19T17:28:31.665882+00:00",
   "li:4502590458": "2026-12-19T17:28:31.665882+00:00",
-  "li:4502985080": "2026-12-19T17:28:31.665882+00:00"
+  "li:4502985080": "2026-12-19T17:28:31.665882+00:00",
+  "li:4502582717": "2026-12-19T20:25:59.668527+00:00"
  },
  "recent": [
+  {
+   "id": "li:4502582717",
+   "title": "UI/UX Designer",
+   "company": "Otobiz",
+   "location": "India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-otobiz-4502582717",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T20:25:59.668527+00:00"
+  },
   {
    "id": "li:4502985080",
    "title": "Senior Product Designer",
@@ -3701,17 +3713,6 @@
    "posted": "2026-11-12T00:00:00",
    "salary": "",
    "first_seen": "2026-11-12T22:21:36.112397+00:00"
-  },
-  {
-   "id": "li:4489092349",
-   "title": "Product Designer",
-   "company": "ViscoTrack",
-   "location": "Greater Bengaluru Area",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-viscotrack-4489092349",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T16:18:21.839222+00:00"
   }
  ],
  "email_pending": [
@@ -8103,6 +8104,17 @@
    "posted": "2026-12-19T00:00:00",
    "salary": "",
    "first_seen": "2026-12-19T17:28:31.665882+00:00"
+  },
+  {
+   "id": "li:4502582717",
+   "title": "UI/UX Designer",
+   "company": "Otobiz",
+   "location": "India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-otobiz-4502582717",
+   "source": "LinkedIn",
+   "posted": "2026-12-19T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-19T20:25:59.668527+00:00"
   }
  ],
  "last_email_date": ""
