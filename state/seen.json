@@ -415,9 +415,21 @@
   "li:4502847796": "2026-12-21T06:41:24.943744+00:00",
   "li:4504549843": "2026-12-21T06:41:24.943744+00:00",
   "li:4504563053": "2026-12-21T06:41:24.943744+00:00",
-  "li:4502847761": "2026-12-21T06:41:24.943744+00:00"
+  "li:4502847761": "2026-12-21T06:41:24.943744+00:00",
+  "li:4504035952": "2026-12-21T23:02:56.441342+00:00"
  },
  "recent": [
+  {
+   "id": "li:4504035952",
+   "title": "Product Designer",
+   "company": "IndieFolio",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-indiefolio-4504035952",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-21T23:02:56.441342+00:00"
+  },
   {
    "id": "li:4502847761",
    "title": "Senior Product Designer",
@@ -3706,17 +3718,6 @@
    "posted": "2026-11-12T00:00:00",
    "salary": "",
    "first_seen": "2026-11-13T02:44:16.416427+00:00"
-  },
-  {
-   "id": "li:4489265987",
-   "title": "UI/UX Designer (Figma/Prototype)",
-   "company": "Krwizard",
-   "location": "India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-figma-prototype-at-krwizard-4489265987",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-12T22:21:36.112397+00:00"
   }
  ],
  "email_pending": [
@@ -8163,6 +8164,17 @@
    "posted": "2026-12-21T00:00:00",
    "salary": "",
    "first_seen": "2026-12-21T06:41:24.943744+00:00"
+  },
+  {
+   "id": "li:4504035952",
+   "title": "Product Designer",
+   "company": "IndieFolio",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-indiefolio-4504035952",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-21T23:02:56.441342+00:00"
   }
  ],
  "last_email_date": ""
