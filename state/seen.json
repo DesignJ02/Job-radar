@@ -416,9 +416,57 @@
   "li:4504549843": "2026-12-21T06:41:24.943744+00:00",
   "li:4504563053": "2026-12-21T06:41:24.943744+00:00",
   "li:4502847761": "2026-12-21T06:41:24.943744+00:00",
-  "li:4504035952": "2026-12-21T23:02:56.441342+00:00"
+  "li:4504035952": "2026-12-21T23:02:56.441342+00:00",
+  "li:4504004141": "2026-12-22T03:53:00.718385+00:00",
+  "li:4504820600": "2026-12-22T03:53:00.718385+00:00",
+  "li:4504567547": "2026-12-22T03:53:00.718385+00:00",
+  "li:4504038301": "2026-12-22T03:53:00.718385+00:00"
  },
  "recent": [
+  {
+   "id": "li:4504038301",
+   "title": "Senior Product Designer",
+   "company": "MathCo",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-mathco-4504038301",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T03:53:00.718385+00:00"
+  },
+  {
+   "id": "li:4504567547",
+   "title": "User Experience Designer",
+   "company": "Recrew AI",
+   "location": "Bangalore Urban, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-recrew-ai-4504567547",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T03:53:00.718385+00:00"
+  },
+  {
+   "id": "li:4504820600",
+   "title": "Senior User Experience Designer",
+   "company": "Deltek",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-at-deltek-4504820600",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T03:53:00.718385+00:00"
+  },
+  {
+   "id": "li:4504004141",
+   "title": "AI-Powered UI/UX & Product Designer",
+   "company": "Quess IT Solutions",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ai-powered-ui-ux-product-designer-at-quess-it-solutions-4504004141",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T03:53:00.718385+00:00"
+  },
   {
    "id": "li:4504035952",
    "title": "Product Designer",
@@ -3674,50 +3722,6 @@
    "posted": "2026-11-13T00:00:00",
    "salary": "",
    "first_seen": "2026-11-13T10:01:58.855502+00:00"
-  },
-  {
-   "id": "li:4488908307",
-   "title": "Senior Product Designer",
-   "company": "Curefit",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-curefit-4488908307",
-   "source": "LinkedIn",
-   "posted": "2026-11-13T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-13T10:01:58.855502+00:00"
-  },
-  {
-   "id": "li:4480069968",
-   "title": "Senior UX Designer, Marketplace & CX",
-   "company": "eBay",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-marketplace-cx-at-ebay-4480069968",
-   "source": "LinkedIn",
-   "posted": "2026-11-13T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-13T10:01:58.855502+00:00"
-  },
-  {
-   "id": "li:4488592762",
-   "title": "Product Designer (UI/UX)",
-   "company": "futureMBBS",
-   "location": "Gurugram, Haryana, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-ui-ux-at-futurembbs-4488592762",
-   "source": "LinkedIn",
-   "posted": "2026-11-13T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-13T10:01:58.855502+00:00"
-  },
-  {
-   "id": "li:4490507772",
-   "title": "Product Designer",
-   "company": "AIFISE",
-   "location": "Bhilai, Chhattisgarh, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-aifise-4490507772",
-   "source": "LinkedIn",
-   "posted": "2026-11-12T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-13T02:44:16.416427+00:00"
   }
  ],
  "email_pending": [
@@ -8175,6 +8179,50 @@
    "posted": "2026-12-21T00:00:00",
    "salary": "",
    "first_seen": "2026-12-21T23:02:56.441342+00:00"
+  },
+  {
+   "id": "li:4504038301",
+   "title": "Senior Product Designer",
+   "company": "MathCo",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-mathco-4504038301",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T03:53:00.718385+00:00"
+  },
+  {
+   "id": "li:4504567547",
+   "title": "User Experience Designer",
+   "company": "Recrew AI",
+   "location": "Bangalore Urban, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-recrew-ai-4504567547",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T03:53:00.718385+00:00"
+  },
+  {
+   "id": "li:4504820600",
+   "title": "Senior User Experience Designer",
+   "company": "Deltek",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-user-experience-designer-at-deltek-4504820600",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T03:53:00.718385+00:00"
+  },
+  {
+   "id": "li:4504004141",
+   "title": "AI-Powered UI/UX & Product Designer",
+   "company": "Quess IT Solutions",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ai-powered-ui-ux-product-designer-at-quess-it-solutions-4504004141",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T03:53:00.718385+00:00"
   }
  ],
  "last_email_date": ""
