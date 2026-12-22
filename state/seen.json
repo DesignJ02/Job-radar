@@ -431,9 +431,33 @@
   "li:4505173392": "2026-12-22T17:49:53.682254+00:00",
   "li:4504437001": "2026-12-22T17:49:53.682254+00:00",
   "li:4501032796": "2026-12-22T17:49:53.682254+00:00",
-  "li:4504084481": "2026-12-22T17:49:53.682254+00:00"
+  "li:4504084481": "2026-12-22T17:49:53.682254+00:00",
+  "li:4505447519": "2026-12-22T22:39:44.866058+00:00",
+  "li:4505110448": "2026-12-22T22:39:44.866058+00:00"
  },
  "recent": [
+  {
+   "id": "li:4505110448",
+   "title": "UI/UX Designer",
+   "company": "Foiwe Info Global Solutions",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-foiwe-info-global-solutions-4505110448",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T22:39:44.866058+00:00"
+  },
+  {
+   "id": "li:4505447519",
+   "title": "Senior Product Designer",
+   "company": "Paylocity",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-paylocity-4505447519",
+   "source": "LinkedIn",
+   "posted": "2026-12-22T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T22:39:44.866058+00:00"
+  },
   {
    "id": "li:4504084481",
    "title": "Senior UX Designer",
@@ -3711,28 +3735,6 @@
    "posted": "2026-11-14T00:00:00",
    "salary": "",
    "first_seen": "2026-11-14T16:06:15.359180+00:00"
-  },
-  {
-   "id": "li:4448390474",
-   "title": "User Experience Designer",
-   "company": "Accenture in India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-accenture-in-india-4448390474",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T16:06:15.359180+00:00"
-  },
-  {
-   "id": "li:4489857745",
-   "title": "Creative Designer – Real Estate | Reels & UI/UX",
-   "company": "VAIGAA PROPERTIES",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/creative-designer-%E2%80%93-real-estate-reels-ui-ux-at-vaigaa-properties-4489857745",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T09:40:18.349886+00:00"
   }
  ],
  "email_pending": [
@@ -8355,6 +8357,28 @@
    "posted": "2026-12-22T00:00:00",
    "salary": "",
    "first_seen": "2026-12-22T17:49:53.682254+00:00"
+  },
+  {
+   "id": "li:4505110448",
+   "title": "UI/UX Designer",
+   "company": "Foiwe Info Global Solutions",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-foiwe-info-global-solutions-4505110448",
+   "source": "LinkedIn",
+   "posted": "2026-12-21T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T22:39:44.866058+00:00"
+  },
+  {
+   "id": "li:4505447519",
+   "title": "Senior Product Designer",
+   "company": "Paylocity",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-paylocity-4505447519",
+   "source": "LinkedIn",
+   "posted": "2026-12-22T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-22T22:39:44.866058+00:00"
   }
  ],
  "last_email_date": ""
