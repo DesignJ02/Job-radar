@@ -435,9 +435,33 @@
   "li:4505447519": "2026-12-22T22:39:44.866058+00:00",
   "li:4505110448": "2026-12-22T22:39:44.866058+00:00",
   "li:4505607079": "2026-12-23T02:55:12.376885+00:00",
-  "li:4503176806": "2026-12-23T02:55:12.376885+00:00"
+  "li:4503176806": "2026-12-23T02:55:12.376885+00:00",
+  "li:4505697143": "2026-12-23T09:25:04.283643+00:00",
+  "li:4503583619": "2026-12-23T09:25:04.283643+00:00"
  },
  "recent": [
+  {
+   "id": "li:4503583619",
+   "title": "Senior Product Designer, Design System",
+   "company": "PhonePe",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-design-system-at-phonepe-4503583619",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-23T09:25:04.283643+00:00"
+  },
+  {
+   "id": "li:4505697143",
+   "title": "Senior UI UX Designer",
+   "company": "Tarento Group",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-at-tarento-group-4505697143",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-23T09:25:04.283643+00:00"
+  },
   {
    "id": "li:4503176806",
    "title": "Product Designer",
@@ -3715,28 +3739,6 @@
    "posted": "2026-11-14T00:00:00",
    "salary": "",
    "first_seen": "2026-11-14T20:41:42.960045+00:00"
-  },
-  {
-   "id": "li:4438640366",
-   "title": "Vice President, Product Design - Pipeline Requisition",
-   "company": "BNY",
-   "location": "Pune/Pimpri-Chinchwad Area",
-   "url": "https://in.linkedin.com/jobs/view/vice-president-product-design-pipeline-requisition-at-bny-4438640366",
-   "source": "LinkedIn",
-   "posted": "2026-11-13T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T16:06:15.359180+00:00"
-  },
-  {
-   "id": "li:4482161145",
-   "title": "Senior Product Designer",
-   "company": "Securin Inc.",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-securin-inc-4482161145",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T16:06:15.359180+00:00"
   }
  ],
  "email_pending": [
@@ -8403,6 +8405,28 @@
    "posted": "2026-12-23T00:00:00",
    "salary": "",
    "first_seen": "2026-12-23T02:55:12.376885+00:00"
+  },
+  {
+   "id": "li:4503583619",
+   "title": "Senior Product Designer, Design System",
+   "company": "PhonePe",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-design-system-at-phonepe-4503583619",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-23T09:25:04.283643+00:00"
+  },
+  {
+   "id": "li:4505697143",
+   "title": "Senior UI UX Designer",
+   "company": "Tarento Group",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-at-tarento-group-4505697143",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-23T09:25:04.283643+00:00"
   }
  ],
  "last_email_date": ""
