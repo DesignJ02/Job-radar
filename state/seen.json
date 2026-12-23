@@ -433,9 +433,33 @@
   "li:4501032796": "2026-12-22T17:49:53.682254+00:00",
   "li:4504084481": "2026-12-22T17:49:53.682254+00:00",
   "li:4505447519": "2026-12-22T22:39:44.866058+00:00",
-  "li:4505110448": "2026-12-22T22:39:44.866058+00:00"
+  "li:4505110448": "2026-12-22T22:39:44.866058+00:00",
+  "li:4505607079": "2026-12-23T02:55:12.376885+00:00",
+  "li:4503176806": "2026-12-23T02:55:12.376885+00:00"
  },
  "recent": [
+  {
+   "id": "li:4503176806",
+   "title": "Product Designer",
+   "company": "ClanX",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-clanx-4503176806",
+   "source": "LinkedIn",
+   "posted": "2026-12-22T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-23T02:55:12.376885+00:00"
+  },
+  {
+   "id": "li:4505607079",
+   "title": "Softobiz - Senior Product Designer - UI/UX",
+   "company": "Softobiz",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/softobiz-senior-product-designer-ui-ux-at-softobiz-4505607079",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-23T02:55:12.376885+00:00"
+  },
   {
    "id": "li:4505110448",
    "title": "UI/UX Designer",
@@ -3709,28 +3733,6 @@
    "company": "Securin Inc.",
    "location": "Chennai, Tamil Nadu, India",
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-securin-inc-4482161145",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T16:06:15.359180+00:00"
-  },
-  {
-   "id": "li:4455917282",
-   "title": "Sr. UX Designer, Amazon Customer Service",
-   "company": "Amazon",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://in.linkedin.com/jobs/view/sr-ux-designer-amazon-customer-service-at-amazon-4455917282",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T16:06:15.359180+00:00"
-  },
-  {
-   "id": "li:4491058485",
-   "title": "Senior Product Designer (UX/UI)",
-   "company": "Revun",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-ux-ui-at-revun-4491058485",
    "source": "LinkedIn",
    "posted": "2026-11-14T00:00:00",
    "salary": "",
@@ -8379,6 +8381,28 @@
    "posted": "2026-12-22T00:00:00",
    "salary": "",
    "first_seen": "2026-12-22T22:39:44.866058+00:00"
+  },
+  {
+   "id": "li:4503176806",
+   "title": "Product Designer",
+   "company": "ClanX",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-clanx-4503176806",
+   "source": "LinkedIn",
+   "posted": "2026-12-22T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-23T02:55:12.376885+00:00"
+  },
+  {
+   "id": "li:4505607079",
+   "title": "Softobiz - Senior Product Designer - UI/UX",
+   "company": "Softobiz",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/softobiz-senior-product-designer-ui-ux-at-softobiz-4505607079",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-23T02:55:12.376885+00:00"
   }
  ],
  "last_email_date": ""
