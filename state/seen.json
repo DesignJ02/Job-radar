@@ -437,9 +437,45 @@
   "li:4505607079": "2026-12-23T02:55:12.376885+00:00",
   "li:4503176806": "2026-12-23T02:55:12.376885+00:00",
   "li:4505697143": "2026-12-23T09:25:04.283643+00:00",
-  "li:4503583619": "2026-12-23T09:25:04.283643+00:00"
+  "li:4503583619": "2026-12-23T09:25:04.283643+00:00",
+  "li:4506156268": "2026-12-24T08:19:23.582156+00:00",
+  "li:4503880936": "2026-12-24T08:19:23.582156+00:00",
+  "li:4504674140": "2026-12-24T08:19:23.582156+00:00"
  },
  "recent": [
+  {
+   "id": "li:4504674140",
+   "title": "UI/UX Designer",
+   "company": "ZenoCloud",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-zenocloud-4504674140",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T08:19:23.582156+00:00"
+  },
+  {
+   "id": "li:4503880936",
+   "title": "User Experience Designer",
+   "company": "LYFeX",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-lyfex-4503880936",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T08:19:23.582156+00:00"
+  },
+  {
+   "id": "li:4506156268",
+   "title": "UI/UX Designer",
+   "company": "Ultimutt™",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-ultimutt%E2%84%A2-4506156268",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T08:19:23.582156+00:00"
+  },
   {
    "id": "li:4503583619",
    "title": "Senior Product Designer, Design System",
@@ -3702,39 +3738,6 @@
    "company": "Papigen",
    "location": "India",
    "url": "https://in.linkedin.com/jobs/view/senior-ux-ui-designer-at-papigen-4489850883",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T20:41:42.960045+00:00"
-  },
-  {
-   "id": "li:4489349821",
-   "title": "Uiux",
-   "company": "Stinv Infotech",
-   "location": "Surat, Gujarat, India",
-   "url": "https://in.linkedin.com/jobs/view/uiux-at-stinv-infotech-4489349821",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T20:41:42.960045+00:00"
-  },
-  {
-   "id": "li:4489895688",
-   "title": "UI/UX Designers",
-   "company": "Kanan.co",
-   "location": "Vadodara, Gujarat, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designers-at-kanan-co-4489895688",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T20:41:42.960045+00:00"
-  },
-  {
-   "id": "li:4491095475",
-   "title": "UI/UX Product Designer",
-   "company": "Source of Life Technologies",
-   "location": "Gurugram, Haryana, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-product-designer-at-source-of-life-technologies-4491095475",
    "source": "LinkedIn",
    "posted": "2026-11-14T00:00:00",
    "salary": "",
@@ -8427,6 +8430,39 @@
    "posted": "2026-12-23T00:00:00",
    "salary": "",
    "first_seen": "2026-12-23T09:25:04.283643+00:00"
+  },
+  {
+   "id": "li:4504674140",
+   "title": "UI/UX Designer",
+   "company": "ZenoCloud",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-zenocloud-4504674140",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T08:19:23.582156+00:00"
+  },
+  {
+   "id": "li:4503880936",
+   "title": "User Experience Designer",
+   "company": "LYFeX",
+   "location": "Delhi, India",
+   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-lyfex-4503880936",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T08:19:23.582156+00:00"
+  },
+  {
+   "id": "li:4506156268",
+   "title": "UI/UX Designer",
+   "company": "Ultimutt™",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-ultimutt%E2%84%A2-4506156268",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T08:19:23.582156+00:00"
   }
  ],
  "last_email_date": ""
