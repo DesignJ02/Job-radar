@@ -440,9 +440,81 @@
   "li:4503583619": "2026-12-23T09:25:04.283643+00:00",
   "li:4506156268": "2026-12-24T08:19:23.582156+00:00",
   "li:4503880936": "2026-12-24T08:19:23.582156+00:00",
-  "li:4504674140": "2026-12-24T08:19:23.582156+00:00"
+  "li:4504674140": "2026-12-24T08:19:23.582156+00:00",
+  "li:4506147278": "2026-12-24T15:48:40.226135+00:00",
+  "li:4506152776": "2026-12-24T15:48:40.226135+00:00",
+  "li:4503890348": "2026-12-24T15:48:40.226135+00:00",
+  "li:4505206134": "2026-12-24T15:48:40.226135+00:00",
+  "li:4504961600": "2026-12-24T15:48:40.226135+00:00",
+  "li:4503853715": "2026-12-24T15:48:40.226135+00:00"
  },
  "recent": [
+  {
+   "id": "li:4503853715",
+   "title": "UX/UI Designer",
+   "company": "NNE",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-at-nne-4503853715",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4504961600",
+   "title": "UI/UX Designer",
+   "company": "Maayasthra",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-maayasthra-4504961600",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4505206134",
+   "title": "Senior UI/UX Designer",
+   "company": "Rhythm Innovations",
+   "location": "Bhubaneswar, Odisha, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-at-rhythm-innovations-4505206134",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4503890348",
+   "title": "Jr UI/UX Designer",
+   "company": "Dr. Reddy's Laboratories",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/jr-ui-ux-designer-at-dr-reddy-s-laboratories-4503890348",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4506152776",
+   "title": "UI/UX Designer",
+   "company": "AbhiBus",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-abhibus-4506152776",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4506147278",
+   "title": "Senior Product Designer",
+   "company": "TalentXO",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-talentxo-4506147278",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
   {
    "id": "li:4504674140",
    "title": "UI/UX Designer",
@@ -3676,72 +3748,6 @@
    "posted": "2026-11-15T00:00:00",
    "salary": "",
    "first_seen": "2026-11-15T14:26:48.518441+00:00"
-  },
-  {
-   "id": "li:4446568877",
-   "title": "UI/UX Developer – Data & AI Solutions",
-   "company": "EXL",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-developer-%E2%80%93-data-ai-solutions-at-exl-4446568877",
-   "source": "LinkedIn",
-   "posted": "2026-11-15T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-15T14:26:48.518441+00:00"
-  },
-  {
-   "id": "li:4490215265",
-   "title": "Product Designer",
-   "company": "The Alter Office",
-   "location": "Bangalore Urban, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-the-alter-office-4490215265",
-   "source": "LinkedIn",
-   "posted": "2026-11-15T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-15T06:54:02.812151+00:00"
-  },
-  {
-   "id": "li:4489375411",
-   "title": "User Experience Designer",
-   "company": "Array & Co.",
-   "location": "Gurugram, Haryana, India",
-   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-array-co-4489375411",
-   "source": "LinkedIn",
-   "posted": "2026-11-15T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-15T06:54:02.812151+00:00"
-  },
-  {
-   "id": "li:4489326098",
-   "title": "UI/UX Designer",
-   "company": "Adept Global",
-   "location": "Mumbai Metropolitan Region",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-adept-global-4489326098",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-15T00:17:57.300564+00:00"
-  },
-  {
-   "id": "li:4448355029",
-   "title": "User Experience Designer",
-   "company": "Accenture in India",
-   "location": "Mumbai Metropolitan Region",
-   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-accenture-in-india-4448355029",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T20:41:42.960045+00:00"
-  },
-  {
-   "id": "li:4489850883",
-   "title": "Senior UX/UI Designer",
-   "company": "Papigen",
-   "location": "India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-ui-designer-at-papigen-4489850883",
-   "source": "LinkedIn",
-   "posted": "2026-11-14T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-14T20:41:42.960045+00:00"
   }
  ],
  "email_pending": [
@@ -8463,6 +8469,72 @@
    "posted": "2026-12-24T00:00:00",
    "salary": "",
    "first_seen": "2026-12-24T08:19:23.582156+00:00"
+  },
+  {
+   "id": "li:4503853715",
+   "title": "UX/UI Designer",
+   "company": "NNE",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-at-nne-4503853715",
+   "source": "LinkedIn",
+   "posted": "2026-12-23T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4504961600",
+   "title": "UI/UX Designer",
+   "company": "Maayasthra",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-maayasthra-4504961600",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4505206134",
+   "title": "Senior UI/UX Designer",
+   "company": "Rhythm Innovations",
+   "location": "Bhubaneswar, Odisha, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-at-rhythm-innovations-4505206134",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4503890348",
+   "title": "Jr UI/UX Designer",
+   "company": "Dr. Reddy's Laboratories",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/jr-ui-ux-designer-at-dr-reddy-s-laboratories-4503890348",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4506152776",
+   "title": "UI/UX Designer",
+   "company": "AbhiBus",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-abhibus-4506152776",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4506147278",
+   "title": "Senior Product Designer",
+   "company": "TalentXO",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-talentxo-4506147278",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-24T15:48:40.226135+00:00"
   }
  ],
  "last_email_date": ""
