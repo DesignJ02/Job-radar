@@ -446,9 +446,57 @@
   "li:4503890348": "2026-12-24T15:48:40.226135+00:00",
   "li:4505206134": "2026-12-24T15:48:40.226135+00:00",
   "li:4504961600": "2026-12-24T15:48:40.226135+00:00",
-  "li:4503853715": "2026-12-24T15:48:40.226135+00:00"
+  "li:4503853715": "2026-12-24T15:48:40.226135+00:00",
+  "li:4504271349": "2026-12-25T15:11:22.071976+00:00",
+  "li:4505240604": "2026-12-25T15:11:22.071976+00:00",
+  "li:4505211133": "2026-12-25T15:11:22.071976+00:00",
+  "li:4506307637": "2026-12-25T15:11:22.071976+00:00"
  },
  "recent": [
+  {
+   "id": "li:4506307637",
+   "title": "UI/UX & Front-End Developer",
+   "company": "Kott Software Pvt.Ltd",
+   "location": "Kochi, Kerala, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-front-end-developer-at-kott-software-pvt-ltd-4506307637",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-25T15:11:22.071976+00:00"
+  },
+  {
+   "id": "li:4505211133",
+   "title": "Product Designer",
+   "company": "Design Tokri",
+   "location": "India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-design-tokri-4505211133",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-25T15:11:22.071976+00:00"
+  },
+  {
+   "id": "li:4505240604",
+   "title": "Product Designer",
+   "company": "Synoriq",
+   "location": "Jaipur, Rajasthan, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-synoriq-4505240604",
+   "source": "LinkedIn",
+   "posted": "2026-12-25T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-25T15:11:22.071976+00:00"
+  },
+  {
+   "id": "li:4504271349",
+   "title": "UI/UX Designer",
+   "company": "ESGA",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-esga-4504271349",
+   "source": "LinkedIn",
+   "posted": "2026-12-25T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-25T15:11:22.071976+00:00"
+  },
   {
    "id": "li:4503853715",
    "title": "UX/UI Designer",
@@ -3704,50 +3752,6 @@
    "posted": "2026-11-16T00:00:00",
    "salary": "",
    "first_seen": "2026-11-16T03:07:31.480937+00:00"
-  },
-  {
-   "id": "li:4490240583",
-   "title": "Senior Product Designer",
-   "company": "DUSQ",
-   "location": "Delhi, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-dusq-4490240583",
-   "source": "LinkedIn",
-   "posted": "2026-11-15T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-15T23:40:18.288371+00:00"
-  },
-  {
-   "id": "li:4490219454",
-   "title": "User Experience Designer",
-   "company": "Zetheta Algorithms Private Limited",
-   "location": "India",
-   "url": "https://in.linkedin.com/jobs/view/user-experience-designer-at-zetheta-algorithms-private-limited-4490219454",
-   "source": "LinkedIn",
-   "posted": "2026-11-15T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-15T19:53:26.849134+00:00"
-  },
-  {
-   "id": "li:4456759187",
-   "title": "Senior UX Designer",
-   "company": "MakeMyTrip",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-at-makemytrip-4456759187",
-   "source": "LinkedIn",
-   "posted": "2026-11-15T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-15T19:53:26.849134+00:00"
-  },
-  {
-   "id": "li:4490221433",
-   "title": "UI/UX DESIGNER & QUALITY ASSURANCE SPECIALIST",
-   "company": "HOSHŌ DIGITAL",
-   "location": "Guwahati, Assam, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-quality-assurance-specialist-at-hosh%C5%8D-digital-4490221433",
-   "source": "LinkedIn",
-   "posted": "2026-11-15T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-15T14:26:48.518441+00:00"
   }
  ],
  "email_pending": [
@@ -8535,6 +8539,50 @@
    "posted": "2026-12-24T00:00:00",
    "salary": "",
    "first_seen": "2026-12-24T15:48:40.226135+00:00"
+  },
+  {
+   "id": "li:4506307637",
+   "title": "UI/UX & Front-End Developer",
+   "company": "Kott Software Pvt.Ltd",
+   "location": "Kochi, Kerala, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-front-end-developer-at-kott-software-pvt-ltd-4506307637",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-25T15:11:22.071976+00:00"
+  },
+  {
+   "id": "li:4505211133",
+   "title": "Product Designer",
+   "company": "Design Tokri",
+   "location": "India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-design-tokri-4505211133",
+   "source": "LinkedIn",
+   "posted": "2026-12-24T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-25T15:11:22.071976+00:00"
+  },
+  {
+   "id": "li:4505240604",
+   "title": "Product Designer",
+   "company": "Synoriq",
+   "location": "Jaipur, Rajasthan, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-synoriq-4505240604",
+   "source": "LinkedIn",
+   "posted": "2026-12-25T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-25T15:11:22.071976+00:00"
+  },
+  {
+   "id": "li:4504271349",
+   "title": "UI/UX Designer",
+   "company": "ESGA",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-esga-4504271349",
+   "source": "LinkedIn",
+   "posted": "2026-12-25T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-25T15:11:22.071976+00:00"
   }
  ],
  "last_email_date": ""
