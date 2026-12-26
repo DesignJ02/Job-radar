@@ -450,9 +450,21 @@
   "li:4504271349": "2026-12-25T15:11:22.071976+00:00",
   "li:4505240604": "2026-12-25T15:11:22.071976+00:00",
   "li:4505211133": "2026-12-25T15:11:22.071976+00:00",
-  "li:4506307637": "2026-12-25T15:11:22.071976+00:00"
+  "li:4506307637": "2026-12-25T15:11:22.071976+00:00",
+  "li:4505283324": "2026-12-26T13:43:29.230901+00:00"
  },
  "recent": [
+  {
+   "id": "li:4505283324",
+   "title": "Product Designer",
+   "company": "Design Tokri",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-design-tokri-4505283324",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T13:43:29.230901+00:00"
+  },
   {
    "id": "li:4506307637",
    "title": "UI/UX & Front-End Developer",
@@ -3741,17 +3753,6 @@
    "posted": "2026-11-16T00:00:00",
    "salary": "",
    "first_seen": "2026-11-16T11:06:43.031634+00:00"
-  },
-  {
-   "id": "li:4489720016",
-   "title": "Product Designer",
-   "company": "Techs to Suit Inc",
-   "location": "Gurugram, Haryana, India",
-   "url": "https://in.linkedin.com/jobs/view/product-designer-at-techs-to-suit-inc-4489720016",
-   "source": "LinkedIn",
-   "posted": "2026-11-16T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-16T03:07:31.480937+00:00"
   }
  ],
  "email_pending": [
@@ -8583,6 +8584,17 @@
    "posted": "2026-12-25T00:00:00",
    "salary": "",
    "first_seen": "2026-12-25T15:11:22.071976+00:00"
+  },
+  {
+   "id": "li:4505283324",
+   "title": "Product Designer",
+   "company": "Design Tokri",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-design-tokri-4505283324",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T13:43:29.230901+00:00"
   }
  ],
  "last_email_date": ""
