@@ -451,9 +451,57 @@
   "li:4505240604": "2026-12-25T15:11:22.071976+00:00",
   "li:4505211133": "2026-12-25T15:11:22.071976+00:00",
   "li:4506307637": "2026-12-25T15:11:22.071976+00:00",
-  "li:4505283324": "2026-12-26T13:43:29.230901+00:00"
+  "li:4505283324": "2026-12-26T13:43:29.230901+00:00",
+  "li:4504293963": "2026-12-26T22:13:34.411144+00:00",
+  "li:4505283967": "2026-12-26T22:13:34.411144+00:00",
+  "li:4505287490": "2026-12-26T22:13:34.411144+00:00",
+  "li:4505270528": "2026-12-26T22:13:34.411144+00:00"
  },
  "recent": [
+  {
+   "id": "li:4505270528",
+   "title": "UX Designer III",
+   "company": "PDI Technologies",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-iii-at-pdi-technologies-4505270528",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T22:13:34.411144+00:00"
+  },
+  {
+   "id": "li:4505287490",
+   "title": "UX/UI Designer- E-commerce",
+   "company": "Windborne Solutions",
+   "location": "Jaipur, Rajasthan, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-e-commerce-at-windborne-solutions-4505287490",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T22:13:34.411144+00:00"
+  },
+  {
+   "id": "li:4505283967",
+   "title": "Product Designer",
+   "company": "The Alter Office",
+   "location": "Bangalore Urban, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-the-alter-office-4505283967",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T22:13:34.411144+00:00"
+  },
+  {
+   "id": "li:4504293963",
+   "title": "Product Designer",
+   "company": "Narayana Health",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-narayana-health-4504293963",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T22:13:34.411144+00:00"
+  },
   {
    "id": "li:4505283324",
    "title": "Product Designer",
@@ -3705,50 +3753,6 @@
    "company": "SharepointEmpower Pvt. Ltd.",
    "location": "Rajkot, Gujarat, India",
    "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-sharepointempower-pvt-ltd-4489719648",
-   "source": "LinkedIn",
-   "posted": "2026-11-16T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-16T11:06:43.031634+00:00"
-  },
-  {
-   "id": "li:4489738189",
-   "title": "UI/UX Designer",
-   "company": "Artha Group",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-artha-group-4489738189",
-   "source": "LinkedIn",
-   "posted": "2026-11-16T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-16T11:06:43.031634+00:00"
-  },
-  {
-   "id": "li:4490269526",
-   "title": "Senior UX Designer",
-   "company": "Virtana Corp.",
-   "location": "Pune City, Maharashtra, India",
-   "url": "https://in.linkedin.com/jobs/view/senior-ux-designer-at-virtana-corp-4490269526",
-   "source": "LinkedIn",
-   "posted": "2026-11-16T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-16T11:06:43.031634+00:00"
-  },
-  {
-   "id": "li:4491298497",
-   "title": "Digital Product Designer [T500-30767]",
-   "company": "Albertsons Companies India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/digital-product-designer-t500-30767-at-albertsons-companies-india-4491298497",
-   "source": "LinkedIn",
-   "posted": "2026-11-16T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-16T11:06:43.031634+00:00"
-  },
-  {
-   "id": "li:4489722908",
-   "title": "UX Designer, Professional I",
-   "company": "Zebra Technologies",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/ux-designer-professional-i-at-zebra-technologies-4489722908",
    "source": "LinkedIn",
    "posted": "2026-11-16T00:00:00",
    "salary": "",
@@ -8595,6 +8599,50 @@
    "posted": "2026-12-26T00:00:00",
    "salary": "",
    "first_seen": "2026-12-26T13:43:29.230901+00:00"
+  },
+  {
+   "id": "li:4505270528",
+   "title": "UX Designer III",
+   "company": "PDI Technologies",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-iii-at-pdi-technologies-4505270528",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T22:13:34.411144+00:00"
+  },
+  {
+   "id": "li:4505287490",
+   "title": "UX/UI Designer- E-commerce",
+   "company": "Windborne Solutions",
+   "location": "Jaipur, Rajasthan, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-ui-designer-e-commerce-at-windborne-solutions-4505287490",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T22:13:34.411144+00:00"
+  },
+  {
+   "id": "li:4505283967",
+   "title": "Product Designer",
+   "company": "The Alter Office",
+   "location": "Bangalore Urban, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-the-alter-office-4505283967",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T22:13:34.411144+00:00"
+  },
+  {
+   "id": "li:4504293963",
+   "title": "Product Designer",
+   "company": "Narayana Health",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/product-designer-at-narayana-health-4504293963",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-26T22:13:34.411144+00:00"
   }
  ],
  "last_email_date": ""
