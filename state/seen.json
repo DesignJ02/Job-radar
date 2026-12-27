@@ -455,9 +455,21 @@
   "li:4504293963": "2026-12-26T22:13:34.411144+00:00",
   "li:4505283967": "2026-12-26T22:13:34.411144+00:00",
   "li:4505287490": "2026-12-26T22:13:34.411144+00:00",
-  "li:4505270528": "2026-12-26T22:13:34.411144+00:00"
+  "li:4505270528": "2026-12-26T22:13:34.411144+00:00",
+  "li:4504706238": "2026-12-27T01:30:09.025546+00:00"
  },
  "recent": [
+  {
+   "id": "li:4504706238",
+   "title": "Product Design Consultant",
+   "company": "Kitab",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-design-consultant-at-kitab-4504706238",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-27T01:30:09.025546+00:00"
+  },
   {
    "id": "li:4505270528",
    "title": "UX Designer III",
@@ -3742,17 +3754,6 @@
    "company": "Elephant in the Boardroom",
    "location": "Chennai, Tamil Nadu, India",
    "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-elephant-in-the-boardroom-4490256754",
-   "source": "LinkedIn",
-   "posted": "2026-11-16T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-16T11:06:43.031634+00:00"
-  },
-  {
-   "id": "li:4489719648",
-   "title": "UI/UX Designer",
-   "company": "SharepointEmpower Pvt. Ltd.",
-   "location": "Rajkot, Gujarat, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-sharepointempower-pvt-ltd-4489719648",
    "source": "LinkedIn",
    "posted": "2026-11-16T00:00:00",
    "salary": "",
@@ -8643,6 +8644,17 @@
    "posted": "2026-12-26T00:00:00",
    "salary": "",
    "first_seen": "2026-12-26T22:13:34.411144+00:00"
+  },
+  {
+   "id": "li:4504706238",
+   "title": "Product Design Consultant",
+   "company": "Kitab",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://in.linkedin.com/jobs/view/product-design-consultant-at-kitab-4504706238",
+   "source": "LinkedIn",
+   "posted": "2026-12-26T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-27T01:30:09.025546+00:00"
   }
  ],
  "last_email_date": ""
