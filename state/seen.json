@@ -456,9 +456,21 @@
   "li:4505283967": "2026-12-26T22:13:34.411144+00:00",
   "li:4505287490": "2026-12-26T22:13:34.411144+00:00",
   "li:4505270528": "2026-12-26T22:13:34.411144+00:00",
-  "li:4504706238": "2026-12-27T01:30:09.025546+00:00"
+  "li:4504706238": "2026-12-27T01:30:09.025546+00:00",
+  "li:4505517310": "2026-12-27T07:40:36.322528+00:00"
  },
  "recent": [
+  {
+   "id": "li:4505517310",
+   "title": "UX Designer",
+   "company": "Design Tokri",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-at-design-tokri-4505517310",
+   "source": "LinkedIn",
+   "posted": "2026-12-27T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-27T07:40:36.322528+00:00"
+  },
   {
    "id": "li:4504706238",
    "title": "Product Design Consultant",
@@ -3743,17 +3755,6 @@
    "company": "Prodapt",
    "location": "Greater Chennai Area",
    "url": "https://in.linkedin.com/jobs/view/ux-designer-at-prodapt-4491513101",
-   "source": "LinkedIn",
-   "posted": "2026-11-16T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-16T11:06:43.031634+00:00"
-  },
-  {
-   "id": "li:4490256754",
-   "title": "UI/UX Designer",
-   "company": "Elephant in the Boardroom",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-elephant-in-the-boardroom-4490256754",
    "source": "LinkedIn",
    "posted": "2026-11-16T00:00:00",
    "salary": "",
@@ -8655,6 +8656,17 @@
    "posted": "2026-12-26T00:00:00",
    "salary": "",
    "first_seen": "2026-12-27T01:30:09.025546+00:00"
+  },
+  {
+   "id": "li:4505517310",
+   "title": "UX Designer",
+   "company": "Design Tokri",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/ux-designer-at-design-tokri-4505517310",
+   "source": "LinkedIn",
+   "posted": "2026-12-27T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-27T07:40:36.322528+00:00"
   }
  ],
  "last_email_date": ""
