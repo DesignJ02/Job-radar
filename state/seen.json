@@ -457,9 +457,21 @@
   "li:4505287490": "2026-12-26T22:13:34.411144+00:00",
   "li:4505270528": "2026-12-26T22:13:34.411144+00:00",
   "li:4504706238": "2026-12-27T01:30:09.025546+00:00",
-  "li:4505517310": "2026-12-27T07:40:36.322528+00:00"
+  "li:4505517310": "2026-12-27T07:40:36.322528+00:00",
+  "li:4506673273": "2026-12-28T02:50:19.487137+00:00"
  },
  "recent": [
+  {
+   "id": "li:4506673273",
+   "title": "Senior Product Designer",
+   "company": "TalentXO",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-talentxo-4506673273",
+   "source": "LinkedIn",
+   "posted": "2026-12-28T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-28T02:50:19.487137+00:00"
+  },
   {
    "id": "li:4505517310",
    "title": "UX Designer",
@@ -3744,17 +3756,6 @@
    "company": "Incedo Inc.",
    "location": "Gurugram, Haryana, India",
    "url": "https://in.linkedin.com/jobs/view/senior-ui-ux-designer-%E2%80%93-ai-native-products-at-incedo-inc-4491506078",
-   "source": "LinkedIn",
-   "posted": "2026-11-16T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-16T11:06:43.031634+00:00"
-  },
-  {
-   "id": "li:4491513101",
-   "title": "UX Designer",
-   "company": "Prodapt",
-   "location": "Greater Chennai Area",
-   "url": "https://in.linkedin.com/jobs/view/ux-designer-at-prodapt-4491513101",
    "source": "LinkedIn",
    "posted": "2026-11-16T00:00:00",
    "salary": "",
@@ -8667,6 +8668,17 @@
    "posted": "2026-12-27T00:00:00",
    "salary": "",
    "first_seen": "2026-12-27T07:40:36.322528+00:00"
+  },
+  {
+   "id": "li:4506673273",
+   "title": "Senior Product Designer",
+   "company": "TalentXO",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://in.linkedin.com/jobs/view/senior-product-designer-at-talentxo-4506673273",
+   "source": "LinkedIn",
+   "posted": "2026-12-28T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-28T02:50:19.487137+00:00"
   }
  ],
  "last_email_date": ""
