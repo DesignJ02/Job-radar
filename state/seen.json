@@ -477,9 +477,21 @@
   "li:4506829379": "2026-12-29T11:40:31.190476+00:00",
   "li:4506835477": "2026-12-29T11:40:31.190476+00:00",
   "li:4505569714": "2026-12-29T11:40:31.190476+00:00",
-  "li:4505584308": "2026-12-29T11:40:31.190476+00:00"
+  "li:4505584308": "2026-12-29T11:40:31.190476+00:00",
+  "li:4507566915": "2026-12-31T08:53:56.282196+00:00"
  },
  "recent": [
+  {
+   "id": "li:4507566915",
+   "title": "UI/UX Designer",
+   "company": "Raphe mPhibr",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-raphe-mphibr-4507566915",
+   "source": "LinkedIn",
+   "posted": "2026-12-31T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-31T08:53:56.282196+00:00"
+  },
   {
    "id": "li:4505584308",
    "title": "Product Designer - fuzz",
@@ -3764,17 +3776,6 @@
    "company": "Nielsen",
    "location": "Bengaluru, Karnataka, India",
    "url": "https://in.linkedin.com/jobs/view/senior-product-designer-ii-at-nielsen-4473649766",
-   "source": "LinkedIn",
-   "posted": "2026-11-17T00:00:00",
-   "salary": "",
-   "first_seen": "2026-11-17T21:12:26.774333+00:00"
-  },
-  {
-   "id": "li:4486597441",
-   "title": "Sr Product Designer",
-   "company": "Target",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/sr-product-designer-at-target-4486597441",
    "source": "LinkedIn",
    "posted": "2026-11-17T00:00:00",
    "salary": "",
@@ -8907,6 +8908,17 @@
    "posted": "2026-12-29T00:00:00",
    "salary": "",
    "first_seen": "2026-12-29T11:40:31.190476+00:00"
+  },
+  {
+   "id": "li:4507566915",
+   "title": "UI/UX Designer",
+   "company": "Raphe mPhibr",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/ui-ux-designer-at-raphe-mphibr-4507566915",
+   "source": "LinkedIn",
+   "posted": "2026-12-31T00:00:00",
+   "salary": "",
+   "first_seen": "2026-12-31T08:53:56.282196+00:00"
   }
  ],
  "last_email_date": ""
